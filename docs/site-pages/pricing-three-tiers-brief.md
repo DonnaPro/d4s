@@ -18,7 +18,7 @@ The change: show three tiers side by side, keep the words part-time and full-tim
 
 | | Part-time Core | Part-time Enhanced | Full-time |
 |---|---|---|---|
-| Badge | Most popular | None | All inclusive |
+| Badge | Most popular | Faster results | All inclusive |
 | Sub-line | One third of your EA's capacity | Two thirds of your EA's capacity | Your EA, fully dedicated to you |
 | Capacity bar | 1 of 3 segments filled | 2 of 3 filled | 3 of 3 filled |
 | Price | €2,700 / month | €4,600 / month | €6,500 / month |
@@ -100,7 +100,7 @@ Each card has four expandable features, as today. Features 1 and 3 differ per ti
 
 1. Section heading, unchanged: "Virtual Executive Assistant Pricing That Just Makes Sense". The homepage instance has no heading, as today.
 2. One line under the heading: "You hire a share of one dedicated executive assistant. Choose how much of her week is yours."
-3. Three cards in a row. Order left to right: Core, Enhanced, Full-time. Core carries the "Most popular" badge; Full-time carries "All inclusive". Do not make Full-time the visually dominant card. If one card is emphasised, it is Core.
+3. Three cards in a row. Order left to right: Core, Enhanced, Full-time. Core carries the "Most popular" badge, Enhanced "Faster results", Full-time "All inclusive". Same badge style on all three. Do not make Full-time the visually dominant card. If one card is emphasised, it is Core.
 4. Below the cards, one shared "Limited offer" bar with the onboarding-fee message and the single CTA "Book Your Free Strategy Call", as today. One CTA for the section, not three.
 
 **Card anatomy**
