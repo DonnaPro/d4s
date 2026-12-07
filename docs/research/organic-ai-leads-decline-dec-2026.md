@@ -61,3 +61,39 @@ Monthly totals July to November: €4,250, €3,840, €5,013, €4,831, €5,00
 - **Mentions without clicks.** We know ChatGPT names us for the Europe prompt. We do not know how many people read that and never click, which is how most AI answers are consumed.
 - **Call source** is what the person says on the call. Someone who read about us in ChatGPT and then Googled our name is logged as organic.
 - **Since 29 October** our tracking loads after a 6-second delay to protect page speed, so visitors who leave within 6 seconds are not counted. The weekly Google series shows no step on that date, so the effect is small, but October and November counts are a floor.
+
+## The verdict
+
+**The calls fell because our best buyer channel lost two thirds of its volume in October, and nothing we bought replaced it.** The spend did what it was bought to do: authority up, rankings up, citations up. The click that used to follow a citation stopped following it in the same month, at Google because the answer box took it, at ChatGPT because of the October change. We paid for inputs in a model where the outputs are now decided one step later, in the answer itself.
+
+## The hypothesis
+
+**ChatGPT fell for three reasons stacked on each other, and we can only test them, not prove them.** First, GPT-6 answers more questions from memory and searches less often; for a generic question it lists the brands it already knows (Belay, Time Etc, Virtalent), and DonnaPro is not one of them yet. Second, when it does search, it reads Bing, and our Bing visibility fell about 35% from late September, so we entered the pool less often. Third, the pages it cites most for our niche are vendors' own pricing and comparison pages, and ours were not written to be read that way. The referrer loss hides part of the fall; it does not create it.
+
+## What we should do
+
+**1. Turn the weekly check into a number.** Keep the manual checks from different locations, and add the same 25 questions run ten times each through the API every week, logging every cited page. Cost is a few euros a week. After four weeks every page we might pay for has a citation rate, and every placement we have bought has a before-and-after. Outreach goes only to pages above about 30% on client-market questions.
+
+**2. Fix Bing, because ChatGPT reads it.** Our own pricing, comparison and country pages need to rank in Bing's top results for the questions ChatGPT runs. Bing Webmaster Tools and IndexNow are set up; what is missing is a monthly Bing report next to the Google one, and pages that answer the "how much does it cost" and "which agency" questions in plain text. The pricing section rebuild (three tiers in plain text) is the first such page.
+
+**3. Make our own pages the source instead of renting someone else's.** ChatGPT cited Virtalent's and Time Etc's pricing pages directly in four of nine runs, with no listicle in between. A page that states prices, hours saved, trial terms and a comparison with the alternatives, in plain text, is the cheapest citation we can buy, and it is ours.
+
+**4. Put first-party data where AI and journalists can lift it.** We have 166 sales calls with close rates by source, 91% retention after the trial, 99% rejection in vetting, salary data for EAs across Europe. Published as a yearly "executive assistant cost index for Europe", that is what editorial sites (TechRadar, City AM) and AI answers quote, and the only kind of PR that gets cited rather than just published.
+
+**5. Collect independent mentions, not only placements.** For "Is DonnaPro good" ChatGPT cited Trustpilot, our testimonials page and Indeed. Reviews, Reddit and Quora threads, podcast appearances and YouTube mentions are read by every AI engine, cost time rather than money, and are the independent signal the November core update rewards.
+
+**6. Stop buying unmeasured placements until point 1 gives a rate.** The €2,500 a month in listicle placements goes to the pages with a measured rate, to review generation, and to one data story a quarter. The Laurens and Aylish waves built authority that is now in place; a fourth wave does the same thing again at the same price.
+
+**7. Count AI buyers from the lead, not from the sheet.** Our attribution cookie already stores the AI tag and landing page for every visitor who fills a form. Matching it to the calls in the CRM gives the true number of calls that started in ChatGPT, instead of what the person remembers to say on the call. The "AI Clients" column in the sheet should also count the tag, not only the referrer, from October onward.
+
+**8. Track brand searches as the AI result.** Most people who read an AI answer never click; the ones who are convinced search our name on Google later. Monthly "donnapro" searches in Search Console are the cleanest signal that the citations are working, and the one we do not look at today.
+
+**9. Decide in February, not in December.** December is the yearly low in our niche and the core update is still settling. The fair comparison is January and February 2027 against the same months in 2026, same client-market filter, with the weekly citation log running from now.
+
+## What is missing
+
+- **Search Console by API.** We have no programmatic access, so every page-level comparison is a manual export. Setting it up takes an afternoon and removes the guesswork from reports like this one.
+- **A Bing view.** The key exists; nobody reads the numbers monthly.
+- **A record of what ChatGPT says, not only whom it cites.** For the European prompt it lifts our blurb almost word for word from our own listicle. We should know which of our sentences AI reuses, and write the pricing and comparison pages so the sentence we want quoted is there.
+- **The lost markets.** Germany, Norway and the Netherlands lost 46 to 80% of their Google landings in November. Those searches happen largely in German, Norwegian and Dutch, and our pages are English. Whether a local-language page recovers them is a cheap test on one market.
+- **A conversion path for the answer, not the click.** If the reader of an AI answer never visits, the only thing that reaches them is what the answer says: name, price, trial, the one line that differentiates us. That line should be the same on our site, on the pages we are placed on, and on our Trustpilot profile, because the answer is assembled from all three.
