@@ -22,51 +22,27 @@ footer: DonnaPro · Internal
 
 **6. At Google, position and click rate matter less than they did. Being cited in the AI Overview matters more.** Since 2024 to 2025 most commercial searches in the UK and US show an AI answer above the results, and AI Mode answers with no results page at all. Studies in 2025 measured 35 to 50% fewer clicks for the same position when an AI answer is shown (Pew: clicks on a normal result fell from 15% to 8% of searches; Ahrefs: 34.5% fewer for position one). This is why our rankings rose while clicks stayed flat, and why Virtalent's estimated Google traffic fell from 4,790 to 2,528 a month between June and November and Time Etc's from 746 to 444, while ours rose. Everyone in the niche is losing clicks to the answer box; the only way to keep them is to be the answer. For "virtual assistant agency uk" the AI Overview today names Time Etc, Virtalent, Pink Spaghetti, The Online PA, Ideal PA and Ashwood VA; we are the seventh organic link under it.
 
-**7. Google made two big changes in November, and we lost on some pages and gained on others.** The November core update ran from 10 to 24 November, and in the same weeks Gemini 4 reached AI Mode, with the Google homepage "Search" button replaced by Gemini. Client-market Google visitors per page, 11 October to 8 November against 19 November to 6 December, per day:
+**7. Google made two big changes in November, and we lost on some pages and gained on others.** The November core update ran from 10 to 24 November, and in the same weeks Gemini 4 reached AI Mode, with the Google homepage "Search" button replaced by Gemini. Client-market sessions that started from a Google search, by landing page, 11 October to 8 November against 19 November to 6 December, per day:
 
 | Lost most | Change | | Gained most | Change |
 |---|---|---|---|---|
-| /countries/norway/ | −66% | | /countries/france/ | +105% |
-| /countries/germany/ | −49% | | /guides/executive-assistant-to-ceo/ | +92% |
-| /virtual-executive-assistant/ | −46% | | /countries/ireland/ | +61% |
-| /countries/netherlands/ | −43% | | /get-started/ | +56% |
-| /comparison/best-virtual-assistant-companies-uk/ | −34% | | /pricing/ and homepage | +18 to 20% |
+| /countries/germany/ | −80% | | /guides/executive-assistant-to-ceo/ | +92% |
+| /countries/norway/ | −77% | | /ceo-insights/buy-back-your-time/ | +61% |
+| /countries/netherlands/ | −46% | | /countries/france/ | +43% |
+| /comparison/best-virtual-assistant-companies-uk/ | −27% | | homepage | +22% |
+| /guides/how-to-hire-virtual-assistant-uk/ | −27% | | /countries/ireland/ (5 to 7 sessions) | +125% |
 
-Search Console says the same about the UK cluster: "virtual assistant uk" 9 to 24, "virtual assistant agency uk" 9 to 26, "virtual assistant services uk" 13 to 31, and the UK listicle from 22 to 27. The pages that gained are the ones a buyer lands on after hearing the name (pricing, get-started, homepage) and the CEO guide, whose clicks rose 60% in Search Console even though its main query dropped from 3.8 to 12.1. Volumes per page are small (a handful of visits a day), so these are directions, not precise percentages. The November change is a December problem; it does not explain July to October.
+Search Console says the same about the UK cluster: "virtual assistant uk" 9 to 24, "virtual assistant agency uk" 9 to 26, "virtual assistant services uk" 13 to 31, and the UK listicle from 22 to 27. The pages that lost are country pages and the UK guides that ranked on generic "virtual assistant" searches. The pages that gained are the CEO guide (clicks up 60% in Search Console even though its main query fell from 3.8 to 12.1), the buy-back-your-time article and the homepage, which is mostly brand searches. Volumes per page are a handful of sessions a day, so these are directions, not precise percentages. The November change is a December problem; it does not explain July to October.
 
 **8. The outreach is making us more cited.** In the weekly checks, DonnaPro is now drawn from the pages we were placed on, and the European prompt above is answered from a listicle that names us. What has not followed yet is the click: client-market AI visitors were 41 to 59 a month before and during the waves and 18 to 20 since October, because of what ChatGPT changed in October (fact 10), not because the citations stopped.
 
 **9. Better SEO gives better AI.** AI answers are built from the Bing and Google indexes. A page that ranks is a page that gets retrieved; a page that does not rank is never in the pool. Our Bing impressions rose from 1,770 (June) to 2,600 to 5,000 a month after the waves, then fell about 35% from late September, which is the same window in which ChatGPT visitors fell. Google and AI are not two channels; the second is built on the first.
 
-**10. ChatGPT stopped telling us where visitors come from.** When someone clicks a link in ChatGPT, two labels used to arrive: the browser "referrer" (chatgpt.com) and a tag on the link (`utm_source=chatgpt.com`). The sheet's "AI Clients" column counts the referrer. During the GPT-6 rollout, 8 to 14 October, ChatGPT started opening links with no referrer, and for a week without the tag either; the tag came back, the referrer did not ([Search Engine Roundtable, 14 Oct 2026](https://www.seroundtable.com/utm-parameters-missing-chatgpt-42299.html)). Visitors with the chatgpt.com referrer went from 112 and 122 a week in September to zero from the week of 19 October. Gemini, Perplexity and Claude still send a referrer, so the sheet still sees those three and nothing else. The real fall is smaller than the sheet shows, but it is real: tagged ChatGPT visits to the whole site are down about a third since October, and the part that reaches buyers in our markets fell the most (UK 20 to 8, US 17 to 2, France 21 to 3, August plus September against October plus November).
+**10. ChatGPT stopped telling us where visitors come from.** When someone clicks a link in ChatGPT, two labels used to arrive: the browser "referrer" (chatgpt.com) and a tag on the link (`utm_source=chatgpt.com`). The sheet's "AI Clients" column counts the referrer. During the GPT-6 rollout, 8 to 14 October, ChatGPT started opening links with no referrer, and for a week without the tag either; the tag came back, the referrer did not ([Search Engine Roundtable, 14 Oct 2026](https://www.seroundtable.com/utm-parameters-missing-chatgpt-42299.html)). Visitors with the chatgpt.com referrer went from 112 and 122 a week in September to zero from the week of 19 October. Gemini, Perplexity and Claude still send a referrer, so the sheet still sees those three and nothing else. The real fall is smaller than the sheet shows, but it is real: tagged ChatGPT visits to the whole site are down about a third since October, and the part that reaches buyers in ou**AI visitors.** The sheet's "AI Clients" column and our PostHog count are built from the same visits with different filters: the sheet counts client-facing pages in every country, our count keeps only client markets and adds visitors who arrive with the ChatGPT tag but no referrer. Both are estimates, both are usable for every year, and both show the same thing: steady at 40 to 60 client-market AI visitors a month from June to September, 18 to 20 since October, and October and November 70% below the same months last year. The month-by-month tables are in the monthly reports.
 
-## The numbers behind the facts
+**Google visitors.** Client-market visitors from Google search are up 33 to 43% on last year and down 16 to 22% from the summer. They start a form at 6 to 7.5% of visits every month, so the site converts as before; fewer buyers are arriving. Google Trends for "virtual assistant services" in the UK is a third lower in autumn than in spring, and December is the yearly low.
 
-**AI visitors.** The sheet's column counts every country, so it mixes clients with EA candidates from Spain, Italy, Greece or Romania. The table counts only visitors from client markets on client pages, arriving with any AI label, from PostHog.
-
-| Month | Sheet "AI Clients" | AI visitors, client markets | of which ChatGPT | Same month 2025 |
-|---|---|---|---|---|
-| Jun | 72 | 51 | 43 | – |
-| Jul | 125 | 41 | 37 | – |
-| Aug | 71 | 59 | 53 | 38 |
-| Sep | 100 | 55 | 52 | 63 |
-| Oct | 88 | 18 | 14 | 65 |
-| Nov | 10 | 20 | 14 | 58 |
-
-The sheet overstated AI client traffic all year (candidate countries) and now understates it (missing referrer); November is 20, not 10. The real figure was steady at 40 to 60 a month from June to September, then fell to 18 to 20. Year on year, October and November are down 70%.
-
-**Google visitors, client markets, client pages.**
-
-| Month | 2025 | 2026 |
-|---|---|---|
-| Jun | – | 469 |
-| Jul | – | 466 |
-| Aug | 216 | 495 |
-| Sep | 278 | 477 |
-| Oct | 291 | 416 |
-| Nov | 288 | 384 |
-
-Up 33 to 43% on last year, down 16 to 22% from the summer. Visitors from Google start a form at 6 to 7.5% of visits every month, so the site converts as before; fewer buyers are arriving. Google Trends for "virtual assistant services" in the UK is a third lower in autumn than in spring, and December is the yearly low.
+uyers are arriving. Google Trends for "virtual assistant services" in the UK is a third lower in autumn than in spring, and December is the yearly low.
 
 **The spend.**
 
