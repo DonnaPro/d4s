@@ -70,6 +70,17 @@ Monthly totals July to November: €4,250, €3,840, €5,013, €4,831, €5,00
 
 **ChatGPT fell for three reasons stacked on each other, and we can only test them, not prove them.** First, GPT-6 answers more questions from memory and searches less often; for a generic question it lists the brands it already knows (Belay, Time Etc, Virtalent), and DonnaPro is not one of them yet. Second, when it does search, it reads Bing, and our Bing visibility fell about 35% from late September, so we entered the pool less often. Third, the pages it cites most for our niche are vendors' own pricing and comparison pages, and ours were not written to be read that way. The referrer loss hides part of the fall; it does not create it.
 
+**In one sentence:** in October ChatGPT changed how it answers, and we were on the wrong side of the change. GPT-6 answers more questions from memory, where it knows Belay, Time etc and Virtalent and not us, and when it does search it reads Bing, where our money pages barely rank, so we dropped out of the pool it picks from.
+
+What supports it:
+
+- **Timing.** The fall starts in the week of the GPT-6 rollout, 8 to 14 October, not before and not gradually.
+- **It is not only the label.** Tagged ChatGPT visits to the whole site are down a third since October; client-market buyers are down two thirds. The referrer loss hides part of it, the rest is real.
+- **Memory versus search.** For the generic prompt "best virtual assistant agencies", nine runs named DonnaPro zero times. We appear only when the prompt is narrowed to UK, Europe, founders or executive assistants, where it has to search and finds our listicles.
+- **Bing.** Our Bing impressions fell about 35% from late September, the same window, and the pages ChatGPT cites directly for cost questions are competitors' pricing pages that rank top on Bing, while ours had 214 impressions in three months.
+
+What we cannot prove is the split between the three, and we never will from our own data. The weekly citation log is the only way to see which one moves when we act.
+
 ## What we should do
 
 **1. Turn the weekly check into a number.** Keep the manual checks from different locations, and add the same 25 questions run ten times each through the API every week, logging every cited page. Cost is a few euros a week. After four weeks every page we might pay for has a citation rate, and every placement we have bought has a before-and-after. Outreach goes only to pages above about 30% on client-market questions.
