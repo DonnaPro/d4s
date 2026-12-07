@@ -80,29 +80,3 @@ What supports it:
 - **Bing.** Our Bing impressions fell about 35% from late September, the same window, and the pages ChatGPT cites directly for cost questions are competitors' pricing pages that rank top on Bing, while ours had 214 impressions in three months.
 
 What we cannot prove is the split between the three, and we never will from our own data. The weekly citation log is the only way to see which one moves when we act.
-
-## What we should do
-
-**1. Turn the weekly check into a number.** Keep the manual checks from different locations, and add the same 25 questions run ten times each through the API every week, logging every cited page. Cost is a few euros a week. After four weeks every page we might pay for has a citation rate, and every placement we have bought has a before-and-after. Outreach goes only to pages above about 30% on client-market questions.
-
-**2. Fix Bing, and fix what the visitor sees after the click.** On Bing, our money pages barely exist: the pricing page had 214 impressions in three months, the comparison page none, the UK listicle sits at position 51 for "virtual assistant agencies uk". Bing Webmaster also shows ChatGPT's own search strings among our queries ("uk virtual assistant pricing monthly packages 2026 time etc pink spaghetti", "how much does a good uk executive assistant agency cost per month in gbp?"), so we can see which questions to rank for and where we sit. On the website, the fewer visitors who still arrive have usually read an AI summary first and come to check three things: price, proof and how easy it is to start. The three-tier pricing is the first step. The homepage and pricing page need those three answered above the fold, reviews and the two-month start visible without scrolling, and one CTA that matches what the AI answer promised. This is UX and marketing work, not SEO.
-
-**3. Make our own pages what ChatGPT cites. On the page we have done what can be done; the gap is Bing ranking.** Prices, tiers, trial terms, FAQ and schema are in place. Virtalent and Time etc are cited because Bing ranks their pricing pages at the top for the questions ChatGPT runs, on domain age, link count and hundreds of reviews. Bing weighs links and exact title wording more than Google does. So the how is: titles and H1s that use the words in the questions (cost, pricing, monthly packages, the year); the placements we buy linking to the pricing and comparison pages, not the homepage; review volume on Trustpilot and Google; and the comparison page rebuilt with competitor names and prices so it is retrievable for the queries that name them. Then time: Bing re-ranks slowly.
-
-**4. First-party data for AI and journalists, in progress with Aylish.** 166 sales calls with close rates by source, 91% retention after the trial, 99% rejection in vetting, EA salary data across Europe, as a yearly "executive assistant cost index for Europe". One addition: every piece needs the numbers in its headline and a page on our site that hosts the data, so the AI answer links to us and not only to the outlet.
-
-**5. Independent mentions. Podcasts are in progress; reviews are the next one.** For "Is DonnaPro good" ChatGPT cited Trustpilot, our testimonials page and Indeed. Review volume, Reddit and Quora threads and YouTube mentions are read by every AI engine, cost time rather than money, and are the independent signal the November core update rewards.
-
-**6. Keep buying, change what we buy.** Stopping would mean disappearing from the pages that are read, so the budget stays. The selection rule changes: a placement is worth paying for when the page ranks in Bing's top ten for one of the ChatGPT search strings we see in Webmaster, or shows a measured citation rate from point 1, and when it links to the pricing or comparison page rather than the homepage. Part of the budget moves to a different kind of placement: the directories and review sites ChatGPT already cites for us, and sponsored editorial built on the data from point 4.
-
-**7. Track brand searches as the AI result.** Most people who read an AI answer never click; the ones who are convinced search our name on Google later. Monthly "donnapro" searches in Search Console are the cleanest signal that the citations are working, and the one we do not look at today.
-
-**8. Decide in February, not in December.** December is the yearly low in our niche and the core update is still settling. The fair comparison is January and February 2027 against the same months in 2026, same client-market filter, with the weekly citation log running from now.
-
-## What is missing
-
-- **Search Console by API.** We have no programmatic access, so every page-level comparison is a manual export. Setting it up takes an afternoon and removes the guesswork from reports like this one.
-- **A Bing view.** The key exists; nobody reads the numbers monthly.
-- **A record of what ChatGPT says, not only whom it cites.** For the European prompt it lifts our blurb almost word for word from our own listicle. We should know which of our sentences AI reuses, and write the pricing and comparison pages so the sentence we want quoted is there.
-- **The lost markets.** Germany, Norway and the Netherlands lost 46 to 80% of their Google landings in November. Those searches happen largely in German, Norwegian and Dutch, and our pages are English. Whether a local-language page recovers them is a cheap test on one market.
-- **A conversion path for the answer, not the click.** If the reader of an AI answer never visits, the only thing that reaches them is what the answer says: name, price, trial, the one line that differentiates us. That line should be the same on our site, on the pages we are placed on, and on our Trustpilot profile, because the answer is assembled from all three.
