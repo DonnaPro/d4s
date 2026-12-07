@@ -74,7 +74,7 @@ Monthly totals July to November: €4,250, €3,840, €5,013, €4,831, €5,00
 
 **1. Turn the weekly check into a number.** Keep the manual checks from different locations, and add the same 25 questions run ten times each through the API every week, logging every cited page. Cost is a few euros a week. After four weeks every page we might pay for has a citation rate, and every placement we have bought has a before-and-after. Outreach goes only to pages above about 30% on client-market questions.
 
-**2. Fix Bing, because ChatGPT reads it.** Our own pricing, comparison and country pages need to rank in Bing's top results for the questions ChatGPT runs. Bing Webmaster Tools and IndexNow are set up; what is missing is a monthly Bing report next to the Google one, and pages that answer the "how much does it cost" and "which agency" questions in plain text. The pricing section rebuild (three tiers in plain text) is the first such page.
+**2. Fix Bing, because ChatGPT reads it.** Our own pricing, comparison and country pages need to rank in Bing's top results for the questions ChatGPT runs. Bing Webmaster Tools is set up; what is missing is IndexNow on deploy, a monthly Bing report next to the Google one, and pages that answer the "how much does it cost" and "which agency" questions in plain text. The pricing section rebuild (three tiers in plain text) is the first such page.
 
 **3. Make our own pages the source instead of renting someone else's.** ChatGPT cited Virtalent's and Time Etc's pricing pages directly in four of nine runs, with no listicle in between. A page that states prices, hours saved, trial terms and a comparison with the alternatives, in plain text, is the cheapest citation we can buy, and it is ours.
 
