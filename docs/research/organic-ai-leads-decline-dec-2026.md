@@ -42,8 +42,6 @@ Search Console says the same about the UK cluster: "virtual assistant uk" 9 to 2
 
 **Google visitors.** Client-market visitors from Google search are up 33 to 43% on last year and down 16 to 22% from the summer. They start a form at 6 to 7.5% of visits every month, so the site converts as before; fewer buyers are arriving. Google Trends for "virtual assistant services" in the UK is a third lower in autumn than in spring, and December is the yearly low.
 
-uyers are arriving. Google Trends for "virtual assistant services" in the UK is a third lower in autumn than in spring, and December is the yearly low.
-
 **The spend.**
 
 | Paid | Who | Amount | What it was |
@@ -80,3 +78,32 @@ What supports it:
 - **Bing.** Our Bing impressions fell about 35% from late September, but that is not the cause. The fall is two informational guides published in July whose August spike settled (the what-does-an-executive-assistant-do guide from 1,017 to 500 impressions a month, a careers explainer from 839 to 18) and the UK listicle sliding from 160 to 41. The money pages had nothing to lose: the pricing page had 214 Bing impressions in three months, the comparison page none. That is what matters for ChatGPT: when it searches, it reaches us only through listicles, never through our own pages, while for cost questions it cites competitors' pricing pages that rank at the top of Bing. And the ChatGPT-style search strings that reached our site in Bing's query list went from 16 in September to 2 in October and 1 in November, a small count that points the same way.
 
 What we cannot prove is the split between the three, and we never will from our own data. The weekly citation log is the only way to see which one moves when we act.
+
+## Addendum: two December videos on AI search
+
+Two videos published on 6 and 7 December describe from the outside what the hypothesis describes from our data. Both end by selling a course, and the ChatGPT ranking numbers in the first come from an unverified leak, so they are context, not evidence.
+
+- **[Nico, AI Ranking: "The new era of SEO has just begun" (7 Dec)](https://www.youtube.com/watch?v=7YUmcE-WKQQ).** Search engines no longer rank ten businesses, they select three or four, and nobody sees the rest. ChatGPT reads roughly the first 200 words of a page, and recency weighs far more than meaning or keywords when it picks a source. AI search should be judged by enquiries, not clicks: at Ahrefs it brought 0.5% of visitors and 12% of signups.
+- **[Edward Sturm on Google's 1 December post "How to be heard within the AI search conversation" (6 Dec)](https://www.youtube.com/watch?v=3CSgEvzJHak).** Search Console now shows clicks and click-through rate for AI Overviews and AI Mode, an Insights report of the query groups where a site appears, and lets you link YouTube and social profiles as properties. Lily Ray's publisher data shows which pages still get the click from an AI answer: something to buy, something to check against your own situation, something you can only do on the site. Best-of lists, evergreen how-tos and definitions rarely do. Sturm's view is that AI search optimisation is bottom-of-funnel SEO plus reputation, and that the November core update hit unproofread and templated AI content.
+
+### What they add to our facts
+
+- **Selection is the hypothesis in other words.** GPT-6 names three or four agencies from memory, and we are not one of them. Both videos point to the same fix: be the obvious answer on our own pricing and comparison pages, the pages Bing barely shows.
+- **The Bing spike was the low-click kind.** The two July guides whose August spike settled are evergreen how-tos, the type Lily Ray found AI answers rarely send visitors to.
+- **Templated pages and the core update.** Our biggest November losers were the Germany, Norway and Netherlands pages, all built on one template. France and Ireland gained on the same template, so this is a lead to check, not a finding.
+- **Our pages bury the answer.** On the homepage the first price is word 4,316 and "UK" does not appear in the first 2,000 words. On the comparison page the first price is word 689. The pricing page is right, with the price at word 34 and Europe at word 43. If ChatGPT reads the first 200 words, the homepage tells it we are an EU assistant agency and nothing about who it is for or what it costs.
+- **We can now see part of what we said we cannot.** The Search Console AI report gives clicks per page from AI Overviews and AI Mode. It does not cover ChatGPT, but it is the first measured AI number we have for Google, and it needs only the web interface.
+
+Already covered: robots.txt allows every AI crawler, llms.txt and the agent-readiness fixes went live on 3 December, the weekly VPN citation checks are the mention tracking the first video asks for, and Aylish's data PR and the podcasts are the original, non-commodity content Google asks for.
+
+### Ideas the videos suggest
+
+1. **Pull the Search Console AI report** for June to November by page and set it against the October drop.
+1. **Link YouTube in Search Console** and publish Filip's Looms and the team video there, with descriptions that open with the searched phrase. Sturm counts video descriptions among the sources ChatGPT cites most.
+1. **Rewrite the first 200 words of the homepage and the comparison page** into one paragraph that stands on its own: who we are, who it is for, which markets, from what price.
+1. **Refresh the money pages monthly with a real change**, such as a current retention figure, onboarding days or hours saved by task type, and show the updated month.
+1. **Build one thing an AI answer cannot give:** an EA cost calculator by country and tier, or a downloadable delegation audit. These are the click types that still work, and we have none.
+1. **Put the searched phrase first in the pricing page H1.** Today it opens with the brand.
+1. **Answer forum threads under real names only.** Google says it filters paid or undisclosed praise.
+
+Not worth copying: daily short-form video on every platform, which is the first video's paid product and not where our buyers are, and the ChatGPT cache-stuffing trick in the second, which is grey hat and likely to be patched.
