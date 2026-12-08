@@ -38,7 +38,11 @@ Search Console says the same about the UK cluster: "virtual assistant uk" 9 to 2
 
 **9. Better SEO gives better AI.** AI answers are built from the Bing and Google indexes. A page that ranks is a page that gets retrieved; a page that does not rank is never in the pool. Our Bing impressions rose from 1,770 (June) to 2,600 to 5,000 a month after the waves, then fell about 35% from late September, which is the same window in which ChatGPT visitors fell. Google and AI are not two channels; the second is built on the first.
 
-**10. ChatGPT stopped telling us where visitors come from.** When someone clicks a link in ChatGPT, two labels used to arrive: the browser "referrer" (chatgpt.com) and a tag on the link (`utm_source=chatgpt.com`). The sheet's "AI Clients" column counts the referrer. During the GPT-6 rollout, 8 to 14 October, ChatGPT started opening links with no referrer, and for a week without the tag either; the tag came back, the referrer did not ([Search Engine Roundtable, 14 Oct 2026](https://www.seroundtable.com/utm-parameters-missing-chatgpt-42299.html)). Visitors with the chatgpt.com referrer went from 112 and 122 a week in September to zero from the week of 19 October. Gemini, Perplexity and Claude still send a referrer, so the sheet still sees those three and nothing else. The real fall is smaller than the sheet shows, but it is real: tagged ChatGPT visits to the whole site are down about a third since October, and the part that reaches buyers in ou**AI visitors.** The sheet's "AI Clients" column and our PostHog count are built from the same visits with different filters: the sheet counts client-facing pages in every country, our count keeps only client markets and adds visitors who arrive with the ChatGPT tag but no referrer. Both are estimates, both are usable for every year, and both show the same thing: steady at 40 to 60 client-market AI visitors a month from June to September, 18 to 20 since October, and October and November 70% below the same months last year. The month-by-month tables are in the monthly reports.
+**10. ChatGPT stopped telling us where visitors come from.** When someone clicks a link in ChatGPT, two labels used to arrive: the browser "referrer" (chatgpt.com) and a tag on the link (`utm_source=chatgpt.com`). The sheet's "AI Clients" column counts the referrer. During the GPT-6 rollout, 8 to 14 October, ChatGPT started opening links with no referrer, and for a week without the tag either; the tag came back, the referrer did not ([Search Engine Roundtable, 14 Oct 2026](https://www.seroundtable.com/utm-parameters-missing-chatgpt-42299.html)). Visitors with the chatgpt.com referrer went from 112 and 122 a week in September to zero from the week of 19 October. Gemini, Perplexity and Claude still send a referrer, so the sheet still sees those three and nothing else. The real fall is smaller than the sheet shows, but it is real: tagged ChatGPT visits to the whole site are down about a third since October, and the part that reaches buyers in our markets fell the most (UK 20 to 8, US 17 to 2, France 21 to 3, August plus September against October plus November).
+
+## The numbers behind the facts
+
+**AI visitors.** The sheet's "AI Clients" column and our PostHog count are built from the same visits with different filters: the sheet counts client-facing pages in every country, our count keeps only client markets and adds visitors who arrive with the ChatGPT tag but no referrer. Both are estimates, both are usable for every year, and both show the same thing: steady at 40 to 60 client-market AI visitors a month from June to September, 18 to 20 since October, and October and November 70% below the same months last year. The month-by-month tables are in the monthly reports.
 
 **Google visitors.** Client-market visitors from Google search are up 33 to 43% on last year and down 16 to 22% from the summer. They start a form at 6 to 7.5% of visits every month, so the site converts as before; fewer buyers are arriving. Google Trends for "virtual assistant services" in the UK is a third lower in autumn than in spring, and December is the yearly low.
 
@@ -79,31 +83,41 @@ What supports it:
 
 What we cannot prove is the split between the three, and we never will from our own data. The weekly citation log is the only way to see which one moves when we act.
 
-## Addendum: two December videos on AI search
+## What changed in AI search
 
-Two videos published on 6 and 7 December describe from the outside what the hypothesis describes from our data. Both end by selling a course, and the ChatGPT ranking numbers in the first come from an unverified leak, so they are context, not evidence.
+**AI picks a few names instead of ranking ten.** Search engines used to rank ten businesses and let the buyer choose. ChatGPT and Google's AI answers now name three or four, and nobody sees the rest. The question is no longer which position we hold, but whether we are one of the names.
 
-- **[Nico, AI Ranking: "The new era of SEO has just begun" (7 Dec)](https://www.youtube.com/watch?v=7YUmcE-WKQQ).** Search engines no longer rank ten businesses, they select three or four, and nobody sees the rest. ChatGPT reads roughly the first 200 words of a page, and recency weighs far more than meaning or keywords when it picks a source. AI search should be judged by enquiries, not clicks: at Ahrefs it brought 0.5% of visitors and 12% of signups.
-- **[Edward Sturm on Google's 1 December post "How to be heard within the AI search conversation" (6 Dec)](https://www.youtube.com/watch?v=3CSgEvzJHak).** Search Console now shows clicks and click-through rate for AI Overviews and AI Mode, an Insights report of the query groups where a site appears, and lets you link YouTube and social profiles as properties. Lily Ray's publisher data shows which pages still get the click from an AI answer: something to buy, something to check against your own situation, something you can only do on the site. Best-of lists, evergreen how-tos and definitions rarely do. Sturm's view is that AI search optimisation is bottom-of-funnel SEO plus reputation, and that the November core update hit unproofread and templated AI content.
+**AI reads only the top of a page.** ChatGPT reads roughly the first 200 words of a page when it decides what the page is about. If what we sell, who it is for, where we work and what it costs are not in those words, the page is read as something else or skipped.
 
-### What they add to our facts
+**Fresh pages win.** When ChatGPT chooses between sources, how recently a page was updated weighs far more than its meaning or its keywords. A page updated last month with new information beats a better page untouched for a year. A new date without new content does not count.
 
-- **Selection is the hypothesis in other words.** GPT-6 names three or four agencies from memory, and we are not one of them. Both videos point to the same fix: be the obvious answer on our own pricing and comparison pages, the pages Bing barely shows.
-- **The Bing spike was the low-click kind.** The two July guides whose August spike settled are evergreen how-tos, the type Lily Ray found AI answers rarely send visitors to.
-- **Templated pages and the core update.** Our biggest November losers were the Germany, Norway and Netherlands pages, all built on one template. France and Ireland gained on the same template, so this is a lead to check, not a finding.
-- **Our pages bury the answer.** On the homepage the first price is word 4,316 and "UK" does not appear in the first 2,000 words. On the comparison page the first price is word 689. The pricing page is right, with the price at word 34 and Europe at word 43. If ChatGPT reads the first 200 words, the homepage tells it we are an EU assistant agency and nothing about who it is for or what it costs.
-- **We can now see part of what we said we cannot.** The Search Console AI report gives clicks per page from AI Overviews and AI Mode. It does not cover ChatGPT, but it is the first measured AI number we have for Google, and it needs only the web interface.
+**AI answers still send clicks, but only for some pages.** The click survives when the visitor needs something the answer cannot give: something to buy, something to check against their own situation, something they can only do on the site. Best-of lists, evergreen how-tos and definitions rarely get it, because the answer already says what they say.
 
-Already covered: robots.txt allows every AI crawler, llms.txt and the agent-readiness fixes went live on 3 December, the weekly VPN citation checks are the mention tracking the first video asks for, and Aylish's data PR and the podcasts are the original, non-commodity content Google asks for.
+**Optimising for AI is bottom-of-funnel SEO plus reputation.** For a buying question, AI cites the vendors' own pricing, comparison and service pages, and what other sites say about those vendors. There is no separate AI trick that lasts.
 
-### Ideas the videos suggest
+**The November core update hit unproofread and templated AI content.** Pages built from one template and changed only slightly per market, and articles published without real editing, are the type it pushed down.
 
-1. **Pull the Search Console AI report** for June to November by page and set it against the October drop.
-1. **Link YouTube in Search Console** and publish Filip's Looms and the team video there, with descriptions that open with the searched phrase. Sturm counts video descriptions among the sources ChatGPT cites most.
-1. **Rewrite the first 200 words of the homepage and the comparison page** into one paragraph that stands on its own: who we are, who it is for, which markets, from what price.
-1. **Refresh the money pages monthly with a real change**, such as a current retention figure, onboarding days or hours saved by task type, and show the updated month.
-1. **Build one thing an AI answer cannot give:** an EA cost calculator by country and tier, or a downloadable delegation audit. These are the click types that still work, and we have none.
-1. **Put the searched phrase first in the pricing page H1.** Today it opens with the brand.
-1. **Answer forum threads under real names only.** Google says it filters paid or undisclosed praise.
+## What it means for us
 
-Not worth copying: daily short-form video on every platform, which is the first video's paid product and not where our buyers are, and the ChatGPT cache-stuffing trick in the second, which is grey hat and likely to be patched.
+- **It is the hypothesis in other words.** GPT-6 names three or four agencies from memory, and we are not one of them. The way in is to be the obvious answer on our own pricing and comparison pages, the pages Bing barely shows today.
+- **Our pages bury the answer.** On the homepage the first price is word 4,316, and "UK" does not appear in the first 2,000 words. On the comparison page the first price is word 689. The pricing page is right, with the price at word 34 and Europe at word 43. Read to word 200, the homepage says we are an EU assistant agency and nothing about who it is for or what it costs.
+- **The Bing spike was the low-click kind.** The two July guides whose August spike settled are evergreen how-tos, the type AI answers rarely send visitors to.
+- **The country pages fit the template pattern.** Our biggest November losers were Germany, Norway and the Netherlands, all built on one template. France and Ireland gained on the same template, so this is a lead to check, not a finding.
+
+## Good practice from here
+
+**1. Answer the buyer's question in the first 200 words of every money page.** Homepage, pricing, comparison and country pages open with one paragraph that stands on its own: EU-based executive assistants, fully managed, for CEOs and founders in our markets, from €2,700 a month. The pricing page already does this; the homepage and the comparison page do not.
+
+**2. Write every section so it makes sense on its own.** AI lifts single blocks, not whole pages. A section that starts "Our approach" says nothing when lifted out; a section that starts "A virtual executive assistant for UK founders handles inbox, calendar and travel" does. Every block opens with the subject and the answer.
+
+**3. Refresh the money pages every month with something new.** A current retention figure, onboarding days, hours saved by task type, a new client example, and the updated month shown on the page. The data is already in the CRM.
+
+**4. Give visitors something the AI answer cannot.** An EA cost calculator by market and tier, a delegation audit to download, a check of which tasks an EA can take over. These are the pages that still earn the click, and today we have none.
+
+**5. Make each country page genuinely different.** Each one needs facts only that market has: its own clients, time-zone and language cover, local holidays, price in local currency, a local example. Pages that differ only in the country name are the type the November update pushed down.
+
+**6. Put the words buyers search first.** Title, URL, H1 and first sentence of each money page open with the phrase buyers use, such as "virtual executive assistant pricing" or "virtual assistant agency UK", not with our brand. The pricing page H1 opens with "What Does a DonnaPro Executive Assistant Cost?".
+
+**7. Publish proof, not volume.** Fewer articles on our site, each with something only we have: our own numbers from the CRM and the sales calls, real client cases, Filip's view. Unedited AI-written articles are what the November update punished.
+
+**8. Answer where buyers ask, under real names.** Reddit, Quora and LinkedIn threads about hiring an EU assistant are pulled into AI answers. Filip or Sanda answering under their own name counts; paid or undisclosed praise is filtered out.
