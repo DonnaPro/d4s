@@ -9,10 +9,11 @@ footer: DonnaPro · SEO and AI business case · Internal
 
 ## Where we honestly stand
 
-- **The money did not move calls.** We spent €22.9k from July to November (€5.7k in H1). Google and AI calls: 5.5 a month in H1, then 1, 1, 6, 3 and 4 from July to November. Sales from the channel: 8 in H1, 6 from July to November.
+- **The money did not move calls.** We spent €22.9k from July to November (€5.7k in H1). Google and AI calls: 5.5 a month in H1, then 1, 1, 6, 3 and 4 from July to November.
 - **Google grew until August and is now sliding.** Search visitors in client markets: 495 in August, 384 in November (still a third above last year). Google's 19 November update pushed our UK money searches from about 9th to the mid-20s ("virtual assistant uk" 9 to 24). Bing impressions halved from August to November.
 - **AI clicks collapsed in October.** ChatGPT now answers more from memory and hides where its clicks come from: AI visitors in client markets fell from 55 to 59 a month to 18 to 20. From memory, ChatGPT does not know us ("Donna Pro" is a music app).
-- **It is still our best channel.** Google and AI calls close at 36% (21 of 59 in Filip's log), Meta at 15%. Over half of today's MRR (€48k to €55k of €85.9k) is from clients who first found us through Google or AI. September to November in Filip's log: 3 of 8 organic calls became clients, all three from Google search, two through our own comparison pages; 1 of 15 Meta calls did.
+- **It is still our best channel.** Google and AI calls close at 36% (21 of 59 in Filip's log), Meta at 15%. Over half of today's MRR (€48k to €55k of €85.9k) is from clients who first found us through Google or AI.
+- **Since September the gap is wider.** Filip's and Sanda's calls, 1 Sep to 8 Dec: organic 15 calls, 6 clients (40%); Meta 32 calls, 1 client (3%), with 12 Meta follow-ups still open that Sanda rates at 0 to 10% each. Meta fills the calendar, organic closes.
 
 ## Where the money goes
 
@@ -20,7 +21,7 @@ footer: DonnaPro · SEO and AI business case · Internal
 |---|---|---|
 | Aylish (PR retainer) | €8,750 | €1,750 |
 | Laurens (press placements) | €7,745 | about €1,550 |
-| Our own outreach (listicles, articles, podcasts) | €6,474 | about €1,300 (€1,900 since Sep) |
+| Our own outreach | €6,474 | €1,300 (€1,900 since Sep) |
 | Total | €22,969 | about €4,600 |
 
 The two agencies are 72% of the spend. Our own outreach already runs at about €2k a month.
