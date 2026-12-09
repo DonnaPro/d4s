@@ -15,12 +15,12 @@ The two connect in one place: **consistency**. ChatGPT and Google build their pi
 1. **One fact set.** Every DonnaPro fact and market figure is said the same way on every page (table below).
 2. **Facts repeat, stories do not.** A figure like "91% stay after the trial" should appear everywhere. A founder's story appears on one page only; a story told twice looks templated.
 3. **Name DonnaPro in every fact sentence.** AI answers lift single sentences. "91% of our clients" loses the brand when lifted; "91% of DonnaPro clients" keeps it.
-4. **No counts from the 13-call sample.** Filip has logged 166 sales calls since July 2025. "Every call" or "eight founders" is untrue or makes the sample look tiny. Patterns, or the real total.
+4. **No call counts.** We never publish how many sales calls we take: not the 13-call sample, not the total. Patterns only ("on my sales calls", "founders often tell me").
 5. **First-person lines need their author.** About 80 claims were drafted by AI in Filip's or Dulguun's voice. Each one is approved by that person before it goes live. Olivia already caught one false line, so this is a real risk.
 6. **Real prices stay.** No placeholders: buyers and AI answers look for the price. One price set, matching /pricing/.
 7. **No hours and no clients per assistant on DonnaPro.** Time clients get back (60+ hours a month) is fine; an hour package or "2-3 executives" is not.
 8. **Market figures are sourced and dated**, and the sum is shown. One UK cost basis, one exchange rate, one recruiter fee range.
-9. **Noindex pages.** Index the buyer-facing ones (first-time user, multiple ventures, layoffs, master the art, 60 hours); keep the recruitment ones noindex (deep work, career growth, freelance EAs).
+9. **Noindex pages.** Index the buyer-facing ones (first-time user, multiple ventures, layoffs, 60 hours); master the art stays noindex; keep the recruitment ones noindex (deep work, career growth, freelance EAs).
 10. **Do not change URLs** of pages that rank, even where a word like "outsource" is off-brand.
 
 ## How to read this doc
@@ -31,7 +31,7 @@ This is a copy of Olivia's doc with my column added. Olivia's original is untouc
 - **Why**: the reason, in one or two lines.
 
 ## What changed from Olivia's version
-Of 353 rows, I agree with **221** as written and change **132** (including 6 rows Olivia's doc did not cover). Almost every change comes from five decisions:
+Of 353 rows, I agree with **220** as written and change **133** (including 6 rows Olivia's doc did not cover). Almost every change comes from five decisions:
 1. **One UK in-house cost.** £80,000 salary (top of Robert Walters 2027) + NI + pension = about £92,600 a year (about £7,700 a month); about £108,000 to £114,000 in the first year. It replaces five monthly and four yearly figures.
 2. **Real prices stay** (€2,700 / £2,350 / €6,500 / £5,660); no placeholders.
 3. **One figure per fact**: top 1%, 9 days, two weeks of training, 91% after the trial, Asana 58% (2023), recruiter fee 15 to 20%, one exchange rate.
@@ -44,7 +44,7 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 ### DonnaPro facts
 | Fact | Say it like this, on every page | Retire these versions | Files to check (site source, 8 Dec) |
 |---|---|---|---|
-| **Price** | Part-time from €2,700 / £2,350 a month (€32,400 / £28,200 a year). Full-time €6,500 / £5,660 a month (€78,000 / £67,920 a year). Articles name Part-time and Full-time only; Part-time Enhanced (€4,600) lives on /pricing/. | £25,200 a year (London blog), "around £2,500 a month" (UK worth-it blog), "a monthly retainer of €3,000 to €4,000" (outsourced EA comparison). No [DONNAPRO PRICE] placeholders. | 3 files: outsourced-executive-assistant, outsource-executive-assistant-london, is-a-virtual-executive-assistant-worth-it |
+| **Price** | Part-time from €2,700 / £2,350 a month (€32,400 / £28,200 a year). Full-time €6,500 / £5,660 a month (€78,000 / £67,920 a year). Articles name Part-time and Full-time only. Part-time Enhanced (€4,600) is on staging only for now; keep it out of articles. | £25,200 a year (London blog), "around £2,500 a month" (UK worth-it blog). No [DONNAPRO PRICE] placeholders. The "€3,000 to €4,000" retainer is a market figure, not our price: it stays. | 2 files: outsource-executive-assistant-london, is-a-virtual-executive-assistant-worth-it |
 | **Start** | Your assistant starts within 9 days of signing up. | 9-11 days, one to two weeks, two to four weeks (as onboarding time). | 6 files: q4-executive-assistant-survival-plan, virtual-executive-assistant-cost-uk, virtual-assistant-vs-executive-assistant, executive-assistant-cost-guide, article-howto, SEO titles (rank-math.json) |
 | **Selection** | Top 1% of applicants, through a six-stage selection. State no duration until Filip confirms one. | less than 1%, under 1%, fewer than 1%, less than 3%, "30-day selection", "about six weeks". | 16 files: most-reliable-virtual-executive-assistant-agencies, how-we-vet-executive-assistants, full-time-executive-assistant page, executive-assistant-for-law-firms, top-5-virtual-assistant-services-europe, remote-work-culture-donnapro and 10 more |
 | **Training** | Two weeks of training before any client work. | 20 days. | 2 files: why-freelance-assistants-quit, executive-assistant-salary-europe |
@@ -52,12 +52,12 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 | **Time back** | More than 60 hours a month back (about 15 hours a week). Fine in articles; never on /pricing/, never per tier, never as assistant hours. | Any DonnaPro "hours" package or hour cap, e.g. "60 hrs (dedicated)" in comparison tables. | 1 file: best-virtual-assistant-companies-uk |
 | **Availability** | Available throughout DonnaPro business hours, 08:00 to 16:00 CET. | "your business hours", "in your time zone". | 9 files: top-5-virtual-assistant-services-europe, SEO titles (rank-math.json), switzerland-page, how-to-choose-executive-assistant-agency, faq-page, denmark page and 3 more |
 | **Clients per assistant** | Never stated. A full-time assistant has no other client. | "2-3 executives", "2-4 executives", "three clients", "multiple clients at once". | 22 files: SEO titles (rank-math.json), executive-assistant-agency-vs-offshore-virtual-assistant, remote-work-culture-donnapro, remote-executive-assistant-complete-guide, full-time-executive-assistant page, deep-work-remote-company and 16 more |
-| **Location** | All DonnaPro assistants are based in the EU. Never a headcount. | Any number of assistants. | - |
+| **Location** | DonnaPro assistants are from the EU: say "EU assistants" or "from the EU". Never a headcount. | "based in the EU" (not all of them live in the EU). Any number of assistants. "EU-based" is a separate call: it is in 100 files, including 74 SEO titles and descriptions. | 22 files: SEO titles (rank-math.json), security, PricingSection, virtual-executive-assistant, uk, switzerland-page and 16 more |
 | **Process facts** | 2,500+ pages of SOPs; 50+ data points for matching; IT setup on day seven to nine of onboarding. | - | - |
 | **Clients** | About 40% of clients have never worked with an EA before. About a quarter have their assistant sign the client's own NDA. | - | - |
-| **Industries** | Remove until Filip gives a DonnaPro figure. | "110+ industries": Olivia found it is Spark Agency's figure. It is on country pages, the FAQ page and the VEA page too. | 16 files: SEO titles (rank-math.json), who-we-serve page, virtual-executive-assistant, usa page, full-time-executive-assistant page, virtual-pa and 10 more |
+| **Industries** | Keep "110+ industries". It comes from Spark Agency, but Filip worked with those clients, so the statement is true (Zoran, 9 Dec). | - | - |
 | **Filip with an EA** | Since 2016 (never goes out of date). | "more than seven years", "eight years". | 4 files: our-story, questions-before-hiring-an-executive-assistant, how-i-work-with-my-assistant-to-save-60-hours-per-month, authors |
-| **Sales calls** | Filip has logged 166 sales calls since July 2025 ("more than 160"). Patterns, never counts from the 13-call sample. | "every one of my calls", "eight founders", "seven of the founders", "six founders". | - |
+| **Sales calls** | Never a number of calls. Say "on my sales calls" or "founders often tell me": patterns only. | Any call count ("more than 160", "13 calls"), "eight founders", "seven of the founders", "six founders". | - |
 
 ### Market figures
 | Fact | Say it like this, on every page | Retire these versions | Files to check (site source, 8 Dec) |
@@ -69,7 +69,7 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 | **Recruiter fee** | 15 to 20% of the first year's salary (as on our UK recruitment agencies comparison). | 15 to 25%, up to 30%. | 13 files: executive-assistant-salary-europe, location-content, SEO titles (rank-math.json), executive-assistant-career-path, virtual-executive-assistant-cost-germany, virtual-executive-assistant-cost-uk and 7 more |
 | **Germany / Switzerland / France** | Germany €8,460 a month fully loaded (€7,050 gross + about 20%). Switzerland CHF 11,389 (about €12,400). France €7,273 (cost guide table). | France €9,062; Germany "€5,833" senior; Switzerland top tier CHF 122,736 a year. | 4 files: executive-assistant-cost-guide, outsourced-executive-assistant, virtual-executive-assistant-cost-germany, remaining-country-pages |
 | **Country salary table** | Label: "DonnaPro estimates from published salary surveys, December 2026". UK row sourced: £4,479 / £6,667 / £7,714 (€5,370 / €7,990 / €9,250). | Unlabelled "DonnaPro research". | - |
-| **Exchange rates** | ECB, 3 Dec 2026: €1 = $1.08, $1 = £0.77, £1 = €1.20. One rate and date in every caption. | 1.09, 1.14, 0.756. | - |
+| **Exchange rates** | Only for conversions. DonnaPro prices are set per currency and never converted; salary figures stay in their source's currency. Where a page adds a converted figure (the euro column in the cost guides, CHF to €), use ECB, 3 Dec 2026: £1 = €1.20, $1 = £0.77, €1 = $1.08, and name it in the caption. | 1.09, 1.14, 0.756. | - |
 | **CEO hour value** | €200 / £200 an hour in every worked example. | €250, €300, the implied €480 on the layoff blog. | - |
 | **Asana** | 58% of the working day goes on "work about work" (Asana, Anatomy of Work Index, 2023). | 60% (2019, 2021 or 2023 labels). | 4 files: best-virtual-assistant-companies-startup-founders, ea-vs-va-vs-chief-of-staff, how-to-outsource-admin, ai-for-founders |
 | **Gallup** | Low engagement cost the global economy about $10 trillion in 2025, about 9% of GDP (Gallup, State of the Global Workplace 2026). | $438 billion (2024). | 2 files: what-does-an-executive-assistant-do, best-virtual-assistant-companies-startup-founders |
@@ -102,7 +102,7 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 | Fully Loaded table, salary rows | "Senior EA gross salary / £5,417 / £65,004" and "Top-tier EA gross salary / £7,083 / £84,996" | No change⏎Olivia's note: FLAG Olivia: these are "DonnaPro salary research" with no date. The top tier figure is above the [Robert Walters 2027](https://www.robertwalters.co.uk/our-services/salary-survey/executive-assistant-salaries.html) top (£80,000). Add a dated source, or show the Robert Walters 2027 range next to them. | "Senior EA gross salary / £4,479 / £53,750" and "Top-tier EA gross salary / £6,667 / £80,000", sources under the table (Robert Half 2027, Robert Walters 2027). | Both figures now come from 2027 surveys. |
 | Is a Virtual EA Worth It and FAQ | "At £2,350/month and 60+ hours reclaimed per month, the ROI at a conservative £200/hour CEO value rate is approximately 410%." | No change⏎Olivia's note: FLAG Olivia/Zoran: real DonnaPro prices on the page (£2,350, £5,660, £28,200, £67,920). Confirm or replace with [DONNAPRO PRICE GBP]. | Keep the real price as published (€2,700 / £2,350 part-time, €6,500 / £5,660 full-time). | Buyers and AI answers look for a real price; a placeholder removes it. These match /pricing/. |
 | FAQ: How quickly can a virtual EA be operational | "the time from onboarding to a fully operational EA is typically one to two weeks" | No change⏎Olivia's note: FLAG Olivia: align the two timings on this page. | Your DonnaPro assistant starts within 9 days of signing up. | Matches the 9 days in this page's intro and every other page. |
-| DonnaPro section | "knowledge base built across 110+ industries" | Not in Olivia's doc | Delete "across 110+ industries". | Spark Agency's figure, not DonnaPro's. |
+| DonnaPro section | "knowledge base built across 110+ industries" | Not in Olivia's doc | No change: keep it. | The figure stays (Zoran, 9 Dec). |
 
 ### How Much Does a Virtual Executive Assistant Cost in Germany?
 [https://donnapro.com/guides/virtual-executive-assistant-cost-germany/](https://donnapro.com/guides/virtual-executive-assistant-cost-germany/) · Year matters - verified
@@ -188,7 +188,7 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 | Section | Current | Olivia | Suggested | Why |
 |---|---|---|---|---|
 | Why we published the questions | "A [Gallup study of 143 Inc. 500 CEOs] found that leaders with high delegation talent generated about 33% more revenue" | A [2015 Gallup study of 143 Inc. 500 CEOs] found that leaders with high delegation talent generated about 33% more revenue⏎Olivia's note: Optional. | Same as Olivia. | Agree. |
-| 8. Where are they based | "For UK founders, assistants in Portugal share your time zone, and the rest are one hour ahead." | For UK founders, assistants in Portugal share your time zone. Most of the rest are one hour ahead, and assistants in Romania are two hours ahead.⏎Olivia's note: FLAG Olivia: confirm the current assistant locations. | Same as Olivia, once Operations confirms where assistants are based today. Never a headcount. | Agree. |
+| 8. Where are they based | "For UK founders, assistants in Portugal share your time zone, and the rest are one hour ahead." | For UK founders, assistants in Portugal share your time zone. Most of the rest are one hour ahead, and assistants in Romania are two hours ahead.⏎Olivia's note: FLAG Olivia: confirm the current assistant locations. | Say "DonnaPro assistants are from the EU". Never "based in the EU", never a headcount. | Not all our assistants live in the EU (Zoran, 9 Dec). |
 | Clients per assistant and hours | Lines with clients per assistant and assistant hours (flagged B4, B5 in the claims doc) | Not in Olivia's doc | Delete both. | Removed as company facts on 3 Dec; they are still live here. |
 
 ### When to Hire an Executive Assistant: A Founder's Guide to Knowing You're Ready
@@ -331,7 +331,7 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 
 **Olivia:** No 2027 change needed: no year in the title, meta title, H1 or body, and no dated statistics; the € task values are illustrations, not data (checked live 3 Dec 2026).
 
-**Suggested:** No 2027 change. Remove "110+ industries" (Spark Agency's figure).
+**Suggested:** No 2027 change.
 
 ### How to Build SOPs With AI So You Can Finally Delegate
 [https://donnapro.com/guides/how-to-build-sops-to-delegate/](https://donnapro.com/guides/how-to-build-sops-to-delegate/) · Year removed
@@ -692,7 +692,7 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 | Salary table (Switzerland) | "CHF 11,389 (€12,400)" | No change | Same as Olivia. | Agree. |
 | European Dimension (US) | "FICA contributions run around 7.65%" | No change | Same as Olivia. | Agree. |
 | Salary table (UK) and FAQ | "£4,912 (€5,712) / £6,247 (€7,265) / £7,266 (€8,449)" and "£7,083 becomes £8,273" | No change⏎Olivia's note: Zoran/Olivia: decide the UK basis together with the UK cost guide. The page also uses two salary bases (table vs text: Germany €7,050 vs €7,500, UK £6,247 vs £7,083). | "£4,479 (€5,370) / £6,667 (€7,990) / £7,714 (€9,250)" and "£6,667 (£80,000 a year) becomes about £7,700". Use €7,050 for Germany in both table and text. | The one UK basis; one Germany figure. |
-| Is a Virtual Executive Assistant Worth It? | "At 15 hours/week reclaimed at €250/hour of CEO value, that's €3,750/week, or roughly €180,000 per year in recovered productive capacity." | At 15 hours a week reclaimed at €250 an hour of CEO value, that is €3,750 a week, or roughly €180,000 a year across 48 working weeks.⏎Olivia's note: Olivia: the next sentence says "a monthly retainer of €3,000-€4,000", which does not match DonnaPro's own €2,700 on the same page. | ...roughly €180,000 a year across 48 working weeks, against DonnaPro's €2,700 a month. | Replaces the "€3,000 to €4,000 retainer", which matched no DonnaPro price. |
+| Is a Virtual Executive Assistant Worth It? | "At 15 hours/week reclaimed at €250/hour of CEO value, that's €3,750/week, or roughly €180,000 per year in recovered productive capacity." | At 15 hours a week reclaimed at €250 an hour of CEO value, that is €3,750 a week, or roughly €180,000 a year across 48 working weeks.⏎Olivia's note: Olivia: the next sentence says "a monthly retainer of €3,000-€4,000", which does not match DonnaPro's own €2,700 on the same page. | Olivia's 48-week sum. Keep the retainer, worded as a market figure: "a typical managed EA retainer of €3,000 to €4,000 a month". | The retainer is a market statement, not DonnaPro's price (Zoran, 9 Dec); the wording stops it reading as our price next to €2,700. |
 | Layer 3 and side by side table | "recruitment fees typically run 15-25% of first-year salary"; "Industry avg: 60-70%" | No change⏎Olivia's note: Olivia: align the fee range across pages and source the 60 to 70% retention average. | recruitment fees typically run 15 to 20% of first-year salary; delete the 60 to 70% industry average. | One fee range; no unsourced average. |
 | DonnaPro figures | Meta description "DonnaPro: €2,700/month"; "€6,500", "€32,400", "€78,000"; "2-3 executives" and "2-4 executives" | No change⏎Olivia's note: Zoran: real prices, including in the meta description. Olivia: executives per EA differs inside the page. | Keep the prices. Delete "2-3 executives" and "2-4 executives", and change "91% annual retention" to "91% of clients stay after the 60-day trial". | We never state clients per assistant (a full-time assistant has no other client). |
 
@@ -721,7 +721,7 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 | Conclusion | "Boldly's premium model... with US/UK presence" | If you are an enterprise that needs highly experienced assistants based in North America or Europe, Boldly's premium model delivers that level. | Same as Olivia. | Agree. |
 | Budget section | "at a comparable 60 hours, DonnaPro sits below Boldly and Athena" | No change⏎Olivia's note: Real DonnaPro price. | Keep the real price as published (€2,700 / £2,350 part-time, €6,500 / £5,660 full-time). | Buyers and AI answers look for a real price; a placeholder removes it. These match /pricing/. |
 | DonnaPro section | "€2,700/month", "€6,500/month", "fewer than 1% of applicants", "91% client retention rate (compared to a 60-70% industry average)" | No change⏎Olivia's note: Zoran: real prices. Olivia: the 60 to 70% average has no source. | Keep €2,700 and €6,500. "fewer than 1%" becomes "top 1% of applicants"; "91% client retention rate (compared to a 60-70% industry average)" becomes "91% of clients stay after the 60-day trial". | The site-wide wording; no unsourced average. |
-| DonnaPro pricing and DonnaPro experience | "EA supports 2-3 executives" and "placing executive assistants across 110+ industries" | Not in Olivia's doc | Delete "EA supports 2-3 executives". Change the second to "DonnaPro's experience placing executive assistants with CEOs and founders". | Clients per assistant are never stated; 110+ industries is Spark Agency's figure. |
+| DonnaPro pricing and DonnaPro experience | "EA supports 2-3 executives" and "placing executive assistants across 110+ industries" | Not in Olivia's doc | Delete "EA supports 2-3 executives". Keep "110+ industries". | Clients per assistant are never stated. 110+ industries stays (Zoran, 9 Dec). |
 
 ### Virtual Assistant vs Executive Assistant: 2026 Comparison
 [https://donnapro.com/comparison/virtual-assistant-vs-executive-assistant/](https://donnapro.com/comparison/virtual-assistant-vs-executive-assistant/) · Year removed
@@ -903,8 +903,8 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 |---|---|---|---|
 | 1 | One UK in-house cost basis | £80,000 (top of Robert Walters 2027) + NI 15% above £5,000 + 3% pension = about £92,600 a year (about £7,700 a month); first year about £108,000 to £114,000. | Sourced, the sum is shown, and DonnaPro full-time (£67,920) is still 27% cheaper, and 37 to 40% cheaper in year one. |
 | 2 | One in-house "true annual cost" range | About £42,000 to £114,000 in the first year, on every page. | Olivia's rebuild, with the recruiter fee at 15 to 20% like every other page. |
-| 3 | One exchange rate and date | ECB, 3 Dec 2026: €1 = $1.08, $1 = £0.77, £1 = €1.20, named in every caption. | Agree with Olivia; rounded so pages stay readable. |
-| 4 | Real DonnaPro prices | Keep them. Fix the three that do not match (£25,200, "around £2,500", "€3,000 to €4,000"). | Price is what buyers and AI answers look for. |
+| 3 | One exchange rate and date | Only where a page converts a figure: ECB, 3 Dec 2026 (£1 = €1.20, $1 = £0.77, €1 = $1.08), named in the caption. DonnaPro prices are set per currency, and salaries stay in their source's currency. | Our fees do not move with exchange rates (Zoran, 9 Dec). |
+| 4 | Real DonnaPro prices | Keep them. Fix the two that do not match (£25,200, "around £2,500"). The "€3,000 to €4,000" retainer is a market figure and stays. | Price is what buyers and AI answers look for. |
 | 5 | One Asana figure | 58%, Anatomy of Work Index 2023. | The newest of the two, and most pages already cite 2023. |
 
 ## Order of work
@@ -915,7 +915,6 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 5. **Noindex:** index the buyer pages after their fixes; keep the recruitment pages noindex.
 
 ## Still open, for Filip
-- The "more than 160 sales calls" wording, and the 20 to 30 year AI forecast in his name.
-- "110+ industries": confirm it is Spark Agency's figure, and give a DonnaPro figure if there is one.
+- The 20 to 30 year AI forecast in his name.
 - The length of the selection process (30 days or about six weeks). Until then, no duration on any page.
 - The ten-day holiday story: if it is Joshua Stalets, ask him to be named.

@@ -71,12 +71,12 @@ The two connect in one place: **consistency**. ChatGPT and Google build their pi
 1. **One fact set.** Every DonnaPro fact and market figure is said the same way on every page (table below).
 2. **Facts repeat, stories do not.** A figure like "91% stay after the trial" should appear everywhere. A founder's story appears on one page only; a story told twice looks templated.
 3. **Name DonnaPro in every fact sentence.** AI answers lift single sentences. "91% of our clients" loses the brand when lifted; "91% of DonnaPro clients" keeps it.
-4. **No counts from the 13-call sample.** Filip has logged 166 sales calls since July 2025. "Every call" or "eight founders" is untrue or makes the sample look tiny. Patterns, or the real total.
+4. **No call counts.** We never publish how many sales calls we take: not the 13-call sample, not the total. Patterns only ("on my sales calls", "founders often tell me").
 5. **First-person lines need their author.** About 80 claims were drafted by AI in Filip's or Dulguun's voice. Each one is approved by that person before it goes live. Olivia already caught one false line, so this is a real risk.
 6. **Real prices stay.** No placeholders: buyers and AI answers look for the price. One price set, matching /pricing/.
 7. **No hours and no clients per assistant on DonnaPro.** Time clients get back (60+ hours a month) is fine; an hour package or "2-3 executives" is not.
 8. **Market figures are sourced and dated**, and the sum is shown. One UK cost basis, one exchange rate, one recruiter fee range.
-9. **Noindex pages.** Index the buyer-facing ones (first-time user, multiple ventures, layoffs, master the art, 60 hours); keep the recruitment ones noindex (deep work, career growth, freelance EAs).
+9. **Noindex pages.** Index the buyer-facing ones (first-time user, multiple ventures, layoffs, 60 hours); master the art stays noindex; keep the recruitment ones noindex (deep work, career growth, freelance EAs).
 10. **Do not change URLs** of pages that rank, even where a word like "outsource" is off-brand.
 
 ## How to read this doc
@@ -236,8 +236,8 @@ DECISIONS = '''## Olivia's five decisions: my answers
 |---|---|---|---|
 | 1 | One UK in-house cost basis | £80,000 (top of Robert Walters 2027) + NI 15% above £5,000 + 3% pension = about £92,600 a year (about £7,700 a month); first year about £108,000 to £114,000. | Sourced, the sum is shown, and DonnaPro full-time (£67,920) is still 27% cheaper, and 37 to 40% cheaper in year one. |
 | 2 | One in-house "true annual cost" range | About £42,000 to £114,000 in the first year, on every page. | Olivia's rebuild, with the recruiter fee at 15 to 20% like every other page. |
-| 3 | One exchange rate and date | ECB, 3 Dec 2026: €1 = $1.08, $1 = £0.77, £1 = €1.20, named in every caption. | Agree with Olivia; rounded so pages stay readable. |
-| 4 | Real DonnaPro prices | Keep them. Fix the three that do not match (£25,200, "around £2,500", "€3,000 to €4,000"). | Price is what buyers and AI answers look for. |
+| 3 | One exchange rate and date | Only where a page converts a figure: ECB, 3 Dec 2026 (£1 = €1.20, $1 = £0.77, €1 = $1.08), named in the caption. DonnaPro prices are set per currency, and salaries stay in their source's currency. | Our fees do not move with exchange rates (Zoran, 9 Dec). |
+| 4 | Real DonnaPro prices | Keep them. Fix the two that do not match (£25,200, "around £2,500"). The "€3,000 to €4,000" retainer is a market figure and stays. | Price is what buyers and AI answers look for. |
 | 5 | One Asana figure | 58%, Anatomy of Work Index 2023. | The newest of the two, and most pages already cite 2023. |
 '''
 
@@ -249,8 +249,7 @@ ORDER = '''## Order of work
 5. **Noindex:** index the buyer pages after their fixes; keep the recruitment pages noindex.
 
 ## Still open, for Filip
-- The "more than 160 sales calls" wording, and the 20 to 30 year AI forecast in his name.
-- "110+ industries": confirm it is Spark Agency's figure, and give a DonnaPro figure if there is one.
+- The 20 to 30 year AI forecast in his name.
 - The length of the selection process (30 days or about six weeks). Until then, no duration on any page.
 - The ten-day holiday story: if it is Joshua Stalets, ask him to be named.
 '''

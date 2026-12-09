@@ -14,9 +14,9 @@ UK_Y1 = 'about £108,000 to £114,000'
 # ---------------------------------------------------------------- the one fact set
 FACTS_DONNAPRO = [
     # (fact, say it like this, retire these versions, grep regex of the versions to retire)
-    ('Price', 'Part-time from €2,700 / £2,350 a month (€32,400 / £28,200 a year). Full-time €6,500 / £5,660 a month (€78,000 / £67,920 a year). Articles name Part-time and Full-time only; Part-time Enhanced (€4,600) lives on /pricing/.',
-     '£25,200 a year (London blog), "around £2,500 a month" (UK worth-it blog), "a monthly retainer of €3,000 to €4,000" (outsourced EA comparison). No [DONNAPRO PRICE] placeholders.',
-     r'£25,200|around £2,500|€3,000-€4,000'),
+    ('Price', 'Part-time from €2,700 / £2,350 a month (€32,400 / £28,200 a year). Full-time €6,500 / £5,660 a month (€78,000 / £67,920 a year). Articles name Part-time and Full-time only. Part-time Enhanced (€4,600) is on staging only for now; keep it out of articles.',
+     '£25,200 a year (London blog), "around £2,500 a month" (UK worth-it blog). No [DONNAPRO PRICE] placeholders. The "€3,000 to €4,000" retainer is a market figure, not our price: it stays.',
+     r'£25,200|around £2,500'),
     ('Start', 'Your assistant starts within 9 days of signing up.',
      '9-11 days, one to two weeks, two to four weeks (as onboarding time).',
      r'9-11 days|onboard[^.]{0,60}(one to two weeks|1-2 weeks|two to four weeks|2-4 weeks)|(one to two weeks|1-2 weeks|two to four weeks|2-4 weeks)[^.]{0,40}onboard'),
@@ -35,14 +35,14 @@ FACTS_DONNAPRO = [
     ('Clients per assistant', 'Never stated. A full-time assistant has no other client.',
      '"2-3 executives", "2-4 executives", "three clients", "multiple clients at once".',
      r'2-3 executives|2-4 executives|two to three executives|three clients|multiple clients'),
-    ('Location', 'All DonnaPro assistants are based in the EU. Never a headcount.', 'Any number of assistants.', None),
+    ('Location', 'DonnaPro assistants are from the EU: say "EU assistants" or "from the EU". Never a headcount.', '"based in the EU" (not all of them live in the EU). Any number of assistants. "EU-based" is a separate call: it is in 100 files, including 74 SEO titles and descriptions.', r'based in the EU'),
     ('Process facts', '2,500+ pages of SOPs; 50+ data points for matching; IT setup on day seven to nine of onboarding.', '-', None),
     ('Clients', 'About 40% of clients have never worked with an EA before. About a quarter have their assistant sign the client\'s own NDA.', '-', None),
-    ('Industries', 'Remove until Filip gives a DonnaPro figure.', '"110+ industries": Olivia found it is Spark Agency\'s figure. It is on country pages, the FAQ page and the VEA page too.',
-     r'110\+ industries'),
+    ('Industries', 'Keep "110+ industries". It comes from Spark Agency, but Filip worked with those clients, so the statement is true (Zoran, 9 Dec).', '-',
+     None),
     ('Filip with an EA', 'Since 2016 (never goes out of date).', '"more than seven years", "eight years".', r'(seven|eight) years'),
-    ('Sales calls', 'Filip has logged 166 sales calls since July 2025 ("more than 160"). Patterns, never counts from the 13-call sample.',
-     '"every one of my calls", "eight founders", "seven of the founders", "six founders".', None),
+    ('Sales calls', 'Never a number of calls. Say "on my sales calls" or "founders often tell me": patterns only.',
+     'Any call count ("more than 160", "13 calls"), "eight founders", "seven of the founders", "six founders".', None),
 ]
 
 FACTS_MARKET = [
@@ -58,7 +58,7 @@ FACTS_MARKET = [
     ('Germany / Switzerland / France', 'Germany €8,460 a month fully loaded (€7,050 gross + about 20%). Switzerland CHF 11,389 (about €12,400). France €7,273 (cost guide table).',
      'France €9,062; Germany "€5,833" senior; Switzerland top tier CHF 122,736 a year.', r'€9,062|€5,833'),
     ('Country salary table', 'Label: "DonnaPro estimates from published salary surveys, December 2026". UK row sourced: £4,479 / £6,667 / £7,714 (€5,370 / €7,990 / €9,250).', 'Unlabelled "DonnaPro research".', None),
-    ('Exchange rates', 'ECB, 3 Dec 2026: €1 = $1.08, $1 = £0.77, £1 = €1.20. One rate and date in every caption.', '1.09, 1.14, 0.756.', None),
+    ('Exchange rates', 'Only for conversions. DonnaPro prices are set per currency and never converted; salary figures stay in their source\'s currency. Where a page adds a converted figure (the euro column in the cost guides, CHF to €), use ECB, 3 Dec 2026: £1 = €1.20, $1 = £0.77, €1 = $1.08, and name it in the caption.', '1.09, 1.14, 0.756.', None),
     ('CEO hour value', '€200 / £200 an hour in every worked example.', '€250, €300, the implied €480 on the layoff blog.', None),
     ('Asana', '58% of the working day goes on "work about work" (Asana, Anatomy of Work Index, 2023).', '60% (2019, 2021 or 2023 labels).', r'60%[^.\n]{0,90}Asana|Asana[^.\n]{0,120}\b60%'),
     ('Gallup', 'Low engagement cost the global economy about $10 trillion in 2025, about 9% of GDP (Gallup, State of the Global Workplace 2026).', '$438 billion (2024).', r'438 billion'),
@@ -69,14 +69,14 @@ FACTS_MARKET = [
 # slug -> list of (row index, suggested, why). Index = order of Olivia's rows on that article.
 CLAIMS = {
  'executive-assistant-cost-guide': [
-  (0, 'Part-time or full-time is one of the first questions on almost every sales call I take, and I have taken more than 160 of them since mid-2025. I advise most founders to start part-time, even those who could afford more, because delegating is a habit you build before you need someone full-time.',
-   'Olivia\'s line says the question came up on "every" call, but that count comes from a 13-call sample; Filip has logged 166 calls. The real total is true and a much stronger expertise signal. Filip to approve.'),
+  (0, 'Part-time or full-time is one of the first questions on almost every sales call I take. I advise most founders to start part-time, even those who could afford more, because delegating is a habit you build before you need someone full-time.',
+   'Close to Olivia\'s line, without any number: we never publish how many sales calls we take. Filip to approve.'),
   (1, 'Turnover is the cost most founders miss. Founders who come to DonnaPro after hiring through online platforms often tell us their assistant left after four to six months, and that training the next one took another two to three months.',
    'Same fact, with DonnaPro named so the sentence still makes sense when an AI answer lifts it on its own. The caption (€5,833) and €13,490 issues are fixed in the 2027 doc.'),
  ],
  'virtual-executive-assistant-cost-uk': [
   (0, 'The best measure of trust is whether clients stay when they are free to leave. At DonnaPro, 91% of clients stay after the 60-day trial.',
-   'Drops the "60 to 70% industry average": it has no source anywhere on the site. Also remove "110+ industries" from this page (Spark Agency\'s figure).'),
+   'Drops the "60 to 70% industry average": it has no source anywhere on the site.'),
  ],
  'virtual-executive-assistant-cost-germany': [
   (0, f'Fees are not the only cost of hiring. As our [executive assistant cost guide]({CG}) shows, finding an in-house assistant takes two to four months. A DonnaPro assistant starts within 9 days of signing up.',
@@ -93,13 +93,13 @@ CLAIMS = {
    'Same as Olivia, with DonnaPro named. This page\'s £87,180 / £101,390 cost basis is fixed in the 2027 doc.'),
  ],
  'how-to-hire-virtual-assistant-europe': [
-  (0, 'All DonnaPro assistants are based in the EU and work 08:00 to 16:00 CET, so they work during your day, not overnight.',
+  (0, 'All DonnaPro assistants are from the EU and work 08:00 to 16:00 CET, so they work during your day, not overnight.',
    'The offshore co-founder story is also on the offshore comparison, where it fits best. It stays there once; this page gets the confirmed location and hours.'),
  ],
  'how-to-choose-executive-assistant-agency': [
   (0, 'Ask the agency for a number, not just a process. At DonnaPro it is 9 days from signing up to your assistant starting work.', 'Same as Olivia, shorter, DonnaPro named.'),
-  (1, 'This is the worry I hear most from founders. On my sales calls, the fear of having one more person to manage comes up far more often than price.',
-   'Olivia\'s line says the blocker "was never the price". Filip\'s call log shows price was a loss reason on a handful of calls, so "never" is not true. Also change the page\'s "less-than-1%" to "top 1% of applicants".'),
+  (1, 'This is the worry I hear most from founders. On my sales calls in 2026, the biggest thing that stopped them was never the price. It was the fear of having one more person to manage.',
+   'Same as Olivia: a marketing line in Filip\'s voice (Zoran, 9 Dec). Also change the page\'s "less-than-1%" to "top 1% of applicants".'),
  ],
  'how-to-find-ideal-executive-assistant': [
   (0, 'This is also why DonnaPro does not hand founders a list of candidates. A 20-minute interview tells you little; our matching team uses more than 50 data points to choose.',
@@ -111,7 +111,7 @@ CLAIMS = {
    'Same as Olivia. The page\'s £101,390 and the unsourced "hundreds of founder engagements" are fixed in the 2027 doc.'),
  ],
  'where-to-base-executive-assistant': [
-  (0, 'All DonnaPro assistants are based in the EU and work 08:00 to 16:00 CET.', 'Same as Olivia.'),
+  (0, 'All DonnaPro assistants are from the EU and work 08:00 to 16:00 CET.', 'Olivia\'s line with "from the EU" instead of "based in the EU": not all our assistants live in the EU.'),
   (1, f'As our [executive assistant cost guide]({CG}) shows, a top in-house EA costs an employer €8,460 a month in Germany and CHF 11,389 (about €12,400) in Switzerland, before the cost of hiring.', 'Same as Olivia.'),
  ],
  'how-to-outsource-admin': [
@@ -155,7 +155,7 @@ CLAIMS = {
    'Same as Olivia. Checked 8 Dec: the anchor sentence ends with a colon and a list, so the claim goes after the list.'),
  ],
  'ceo-delegation-playbook': [
-  (0, 'I made this mistake myself at Spark Agency. I had an assistant, but I spent more time explaining tasks than I saved. The problem was me, not her.', 'Same as Olivia: the Spark story lives here. Also remove "110+ industries" from this page.'),
+  (0, 'I made this mistake myself at Spark Agency. I had an assistant, but I spent more time explaining tasks than I saved. The problem was me, not her.', 'Same as Olivia: the Spark story lives here.'),
   (1, 'A typical founder has about eight direct reports. With good systems, that can come down to four one-to-one meetings a week.', 'Same as Olivia.'),
  ],
  'how-to-build-sops-to-delegate': [
@@ -240,7 +240,7 @@ CLAIMS = {
  ],
  'top-5-virtual-assistant-services-europe': [
   (0, 'Ask any agency how they test judgement. At DonnaPro, every candidate solves a short puzzle live, in three minutes, with no laptop, calculator or AI. Real requests from founders rarely come with a clear answer, so we want to see how a person thinks on the spot.',
-   'Same as Olivia. Also remove "110+ industries" and "EA supports 2-3 executives" from this page.'),
+   'Same as Olivia. Also remove "EA supports 2-3 executives" from this page.'),
  ],
  'virtual-assistant-vs-executive-assistant': [
   (0, 'Part-time or full-time is one of the first questions on almost every sales call I take. I almost always say part-time: delegating is a habit, and it is easier to learn with a part-time assistant than a full-time one.', 'Removes "every founder" (13-call sample).'),
@@ -276,7 +276,7 @@ CLAIMS = {
  'outsource-executive-assistant-london': [
   (0, f'Our [UK cost guide]({UKG}) shows the real numbers. A top EA in London earns up to £80,000 a year (Robert Walters, 2027). With employer National Insurance and pension, that is about £92,600 a year, and {UK_Y1} in the first year once you add a recruiter\'s fee and equipment.',
    'Uses the one UK cost basis proposed for every page. Olivia\'s figures (£7,083, £8,280, £99,360) come from the UK cost guide\'s unsourced basis, which changes in the 2027 doc.'),
-  (1, 'This is how DonnaPro works: all our assistants are based in the EU, and a UK client never deals with employment paperwork, only one monthly invoice.', 'Same as Olivia, DonnaPro named.'),
+  (1, 'This is how DonnaPro works: all our assistants are from the EU, and a UK client never deals with employment paperwork, only one monthly invoice.', 'Olivia\'s line, DonnaPro named, and "from the EU" instead of "based in the EU".'),
  ],
  'white-collar-repricing': [
   (0, 'Founders already feel this. Nearly every founder on my sales calls already uses AI, yet many open by asking whether they should use AI instead of an assistant. The better question is how the two work together.', 'Same point, without counts from the 13-call sample.'),
@@ -289,7 +289,7 @@ CLAIMS = {
   (0, 'Instead, clients get fixed hours: DonnaPro assistants are available from 08:00 to 16:00 CET.', 'Same as Olivia. Noindex recruitment page: fine to add, but it will not reach buyers. Remove "multiple clients at once" on this page.'),
  ],
  'master-the-art-of-working-with-an-assistant': [
-  (0, 'At DonnaPro, we made this a rule for every client: if your assistant changes, the new person works alongside the old one before taking over. Everything they need is written down or recorded, so nothing depends on one person\'s memory.', 'Same as Olivia. Page is noindex; index it (buyer-facing).'),
+  (0, 'At DonnaPro, we made this a rule for every client: if your assistant changes, the new person works alongside the old one before taking over. Everything they need is written down or recorded, so nothing depends on one person\'s memory.', 'Same as Olivia. The page stays noindex (Zoran, 9 Dec).'),
  ],
  'how-i-work-with-my-assistant-to-save-60-hours-per-month': [
   (0, 'We go further than most: DonnaPro\'s selection has six stages before any assistant meets a client, and an interview is only one of them.', 'Same as Olivia. Also change "more than seven years" to "since 2016"; index the page.'),
@@ -356,7 +356,7 @@ REFRESH = {
   ('Introduction', 'Asana\'s Anatomy of Work Index found that knowledge workers lose 58% of the working day to work about work (Asana, 2023).', 'The one Asana figure for every page.'),
  ],
  'questions-before-hiring-an-executive-assistant': [
-  ('8. Where are they based', 'Same as Olivia, once Operations confirms where assistants are based today. Never a headcount.', 'Agree.'),
+  ('8. Where are they based', 'Say "DonnaPro assistants are from the EU". Never "based in the EU", never a headcount.', 'Not all our assistants live in the EU (Zoran, 9 Dec).'),
  ],
  'when-to-hire-executive-assistant': [
   ('can’t justify spending £70k on an EA', f'A top-tier EA on £80,000 (the top of the Robert Walters 2027 UK range) costs {UK_FULL} once employer NI and pension are added.', 'The one UK basis. £87,180 had no source.'),
@@ -446,7 +446,7 @@ REFRESH = {
  'outsourced-executive-assistant': [
   ('Title, meta title, H1', 'Keep the URL and title: the page ranks and is linked. Use "managed" instead of "outsourced" only in body copy that describes DonnaPro.', 'Changing a ranking URL costs more than the word.'),
   ('Salary table (UK) and FAQ', '"£4,479 (€5,370) / £6,667 (€7,990) / £7,714 (€9,250)" and "£6,667 (£80,000 a year) becomes about £7,700". Use €7,050 for Germany in both table and text.', 'The one UK basis; one Germany figure.'),
-  ('Is a Virtual Executive Assistant Worth It', '...roughly €180,000 a year across 48 working weeks, against DonnaPro\'s €2,700 a month.', 'Replaces the "€3,000 to €4,000 retainer", which matched no DonnaPro price.'),
+  ('Is a Virtual Executive Assistant Worth It', 'Olivia\'s 48-week sum. Keep the retainer, worded as a market figure: "a typical managed EA retainer of €3,000 to €4,000 a month".', 'The retainer is a market statement, not DonnaPro\'s price (Zoran, 9 Dec); the wording stops it reading as our price next to €2,700.'),
   ('Layer 3', 'recruitment fees typically run 15 to 20% of first-year salary; delete the 60 to 70% industry average.', 'One fee range; no unsourced average.'),
   ('DonnaPro figures', 'Keep the prices. Delete "2-3 executives" and "2-4 executives", and change "91% annual retention" to "91% of clients stay after the 60-day trial".', 'We never state clients per assistant (a full-time assistant has no other client).'),
  ],
@@ -481,7 +481,7 @@ EXTRA = {
    'Hours cell: "Dedicated EA, business hours". Takeaway: "DonnaPro is the only fully managed executive assistant in this comparison priced below the other EA providers: €2,700 a month versus about €3,600 for Boldly and Worxbee at 60 hours."', 'Competitors are compared at their 60-hour plans; DonnaPro is not an hour package.'),
  ],
  'top-5-virtual-assistant-services-europe': [
-  ('DonnaPro pricing and DonnaPro experience', '"EA supports 2-3 executives" and "placing executive assistants across 110+ industries"', 'Delete "EA supports 2-3 executives". Change the second to "DonnaPro\'s experience placing executive assistants with CEOs and founders".', 'Clients per assistant are never stated; 110+ industries is Spark Agency\'s figure.'),
+  ('DonnaPro pricing and DonnaPro experience', '"EA supports 2-3 executives" and "placing executive assistants across 110+ industries"', 'Delete "EA supports 2-3 executives". Keep "110+ industries".', 'Clients per assistant are never stated. 110+ industries stays (Zoran, 9 Dec).'),
  ],
  'executive-assistant-agency-vs-offshore-virtual-assistant': [
   ('DonnaPro section', 'Clients-per-assistant wording ("2-3 executives" or "multiple clients")', 'Delete.', 'Never stated site-wide.'),
@@ -490,14 +490,14 @@ EXTRA = {
   ('Clients per assistant and hours', 'Lines with clients per assistant and assistant hours (flagged B4, B5 in the claims doc)', 'Delete both.', 'Removed as company facts on 3 Dec; they are still live here.'),
  ],
  'virtual-executive-assistant-cost-uk': [
-  ('DonnaPro section', '"knowledge base built across 110+ industries"', 'Delete "across 110+ industries".', 'Spark Agency\'s figure, not DonnaPro\'s.'),
+  ('DonnaPro section', '"knowledge base built across 110+ industries"', 'No change: keep it.', 'The figure stays (Zoran, 9 Dec).'),
  ],
 }
 
 # note-only articles in the refresh doc: slug -> my note
 REFRESH_NOTES = {
  'how-to-choose-executive-assistant-agency': 'Change "less-than-1% assistant acceptance rate" to "top 1% of applicants". No 2027 change otherwise.',
- 'ceo-delegation-playbook': 'No 2027 change. Remove "110+ industries" (Spark Agency\'s figure).',
+ 'ceo-delegation-playbook': 'No 2027 change.',
  'ceo-virtual-assistant-europe-agile-leadership': '"€9,500" becomes: "By delegating 60 hours of work, an executive whose time is worth €200 an hour frees up €12,000 of time every month, against a €2,700 monthly cost." Remove the "Harvard Business Review" attribution unless it links to HBR. "an European" becomes "a European"; delete the empty FAQ heading and the second author bio.',
  'is-a-virtual-executive-assistant-worth-it': '"around £2,500 a month" becomes "from £2,350 a month". "more than £200K+" becomes "more than £200,000". Replace "200 to 400 percent" with the sum: 60 hours at £200 is £12,000 a month against £2,350 (as on the UK cost guide). "£75,000+" becomes "about £70,000 with NI and pension, and closer to £75,000 with equipment". Delete the "30% of first-year salary" bad-hire figure.',
  'is-your-assistant-a-strategic-partner': 'Add 2013 to the McKinsey survey. Delete or source "€40,000 to €75,000". Keep €2,700.',
