@@ -43,9 +43,9 @@ Organic brings fewer leads, but they buy. Meta fills the calendar; organic fills
 - **Less reach.** Without the agencies we reach fewer of the very big outlets.
 - **The real cost is time**, Zoran's and Olivia's. That is why we focus it.
 
-## How we judge it in June 2027
+## How we judge it
 
-We compare April to June 2027 with April to June 2026, when organic brought about 6 sales calls a month.
+Our starting point is the last quarter of 2026, after the fall: 3 organic sales calls in October, 4 in November. In early April we compare January to March 2027 with it. Last year calls fell from the last quarter to the first (about 7 a month to 5), so a rise this time would not be the season. If there is no rise, we change what we spend on. The decision comes in July, comparing April to June 2027 with the same months of 2026, when organic brought about 6 sales calls a month:
 
 - **About 6 or more organic calls a month:** it works. We keep going and add money only where a placement clearly ranked or got quoted by AI.
 - **Fewer calls, but our main UK searches are back in Google's top 10:** it is working slowly. We give it until September.
