@@ -20,7 +20,7 @@ The two connect in one place: **consistency**. ChatGPT and Google build their pi
 6. **Real prices stay.** No placeholders: buyers and AI answers look for the price. One price set, matching /pricing/.
 7. **No hours and no clients per assistant on DonnaPro.** Time clients get back (60+ hours a month) is fine; an hour package or "2-3 executives" is not.
 8. **Market figures are sourced and dated**, and the sum is shown. One UK cost basis, one exchange rate, one recruiter fee range.
-9. **Noindex pages.** Index the buyer-facing ones (first-time user, multiple ventures, layoffs, 60 hours); master the art stays noindex; keep the recruitment ones noindex (deep work, career growth, freelance EAs).
+9. **Noindex pages stay noindex** (Zoran, 9 Dec): the buyer-facing ones (first-time user, multiple ventures, layoffs, 60 hours, master the art) and the recruitment ones (deep work, career growth, freelance EAs).
 10. **Do not change URLs** of pages that rank, even where a word like "outsource" is off-brand.
 
 ## How to read this doc
@@ -47,7 +47,7 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 | **Time back** | More than 60 hours a month back (about 15 hours a week). Fine in articles; never on /pricing/, never per tier, never as assistant hours. | Any DonnaPro "hours" package or hour cap, e.g. "60 hrs (dedicated)" in comparison tables. | 1 file: best-virtual-assistant-companies-uk |
 | **Availability** | Available throughout DonnaPro business hours, 08:00 to 16:00 CET. | "your business hours", "in your time zone". | 9 files: top-5-virtual-assistant-services-europe, SEO titles (rank-math.json), switzerland-page, how-to-choose-executive-assistant-agency, faq-page, denmark page and 3 more |
 | **Clients per assistant** | Never stated. A full-time assistant has no other client. | "2-3 executives", "2-4 executives", "three clients", "multiple clients at once". | 22 files: SEO titles (rank-math.json), executive-assistant-agency-vs-offshore-virtual-assistant, remote-work-culture-donnapro, remote-executive-assistant-complete-guide, full-time-executive-assistant page, deep-work-remote-company and 16 more |
-| **Location** | DonnaPro assistants are from the EU: say "EU assistants" or "from the EU". Never a headcount. | "based in the EU" (not all of them live in the EU). Any number of assistants. "EU-based" is a separate call: it is in 100 files, including 74 SEO titles and descriptions. | 22 files: SEO titles (rank-math.json), security, PricingSection, virtual-executive-assistant, uk, switzerland-page and 16 more |
+| **Location** | DonnaPro assistants are from the EU: say "EU assistants" or "from the EU". Never a headcount. | "based in the EU" (not all of them live in the EU). Any number of assistants. "EU-based" stays (Zoran, 9 Dec). | 22 files: SEO titles (rank-math.json), security, PricingSection, virtual-executive-assistant, uk, switzerland-page and 16 more |
 | **Process facts** | 2,500+ pages of SOPs; 50+ data points for matching; IT setup on day seven to nine of onboarding. | - | - |
 | **Clients** | About 40% of clients have never worked with an EA before. About a quarter have their assistant sign the client's own NDA. | - | - |
 | **Industries** | Keep "110+ industries". It comes from Spark Agency, but Filip worked with those clients, so the statement is true (Zoran, 9 Dec). | - | - |
@@ -556,7 +556,7 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 | Section | Current | Olivia | Suggested | Why |
 |---|---|---|---|---|
 | 1. If You Know How to Work With People, You'll Know How to Work With an Executive Assistant | Nothing yet. Goes after: "If you’ve brought your business this far, then you already know how to communicate, lead, and collaborate." | Many founders have these doubts, even if they do not say so. On a sales call in 2026, one founder told me that needing an assistant made him feel he was not good enough. Many founders feel the same, but almost none of them say it. | Many founders have these doubts, even if they do not say so. On a sales call, one founder told me that needing an assistant made him feel he was not good enough. Many feel the same; almost none say it. | Same as Olivia. |
-| 3. You're Not Just Hiring a Person - You're Getting a System Built for First-Time EA Users | Nothing yet. Goes after: "You don’t have to become a delegation expert overnight." | You are not alone: about 40% of our clients have never worked with an EA before.⏎Olivia's note: **Confirmed** (already live on the what does an EA do guide) | You are not alone: about 40% of DonnaPro clients have never worked with an EA before. | Same as Olivia. The page is noindex today; index it (it is written for buyers), otherwise the claims reach nobody. |
+| 3. You're Not Just Hiring a Person - You're Getting a System Built for First-Time EA Users | Nothing yet. Goes after: "You don’t have to become a delegation expert overnight." | You are not alone: about 40% of our clients have never worked with an EA before.⏎Olivia's note: **Confirmed** (already live on the what does an EA do guide) | You are not alone: about 40% of DonnaPro clients have never worked with an EA before. | Same as Olivia. The page stays noindex (Zoran, 9 Dec). |
 
 ### How We Built a Deep Work Remote Company That Actually Works
 [https://donnapro.com/ceo-insights/deep-work-remote-company/](https://donnapro.com/ceo-insights/deep-work-remote-company/) · Author: Filip Pesek, Founder and CEO
@@ -598,7 +598,7 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 2. **Once Zoran approves the fact set:** apply it site-wide in one pass, including pages outside these docs (country pages, FAQ page, VEA page). The "Still live" column lists them.
 3. **Titles to 2027** on the pages marked "Year matters", with the real Updated date. Titles live in the Rank Math data (src/data/seo/rank-math.json) as well as the article files, and the Related Guides cards repeat old titles.
 4. **Claims last:** after each author approves their first-person lines. Start with the money pages (cost guides and comparisons).
-5. **Noindex:** index the buyer pages after their fixes; keep the recruitment pages noindex.
+5. **Noindex:** every page that is noindex today stays noindex (Zoran, 9 Dec).
 
 ## Still open, for Filip
 - The 20 to 30 year AI forecast in his name.

@@ -20,7 +20,7 @@ The two connect in one place: **consistency**. ChatGPT and Google build their pi
 6. **Real prices stay.** No placeholders: buyers and AI answers look for the price. One price set, matching /pricing/.
 7. **No hours and no clients per assistant on DonnaPro.** Time clients get back (60+ hours a month) is fine; an hour package or "2-3 executives" is not.
 8. **Market figures are sourced and dated**, and the sum is shown. One UK cost basis, one exchange rate, one recruiter fee range.
-9. **Noindex pages.** Index the buyer-facing ones (first-time user, multiple ventures, layoffs, 60 hours); master the art stays noindex; keep the recruitment ones noindex (deep work, career growth, freelance EAs).
+9. **Noindex pages stay noindex** (Zoran, 9 Dec): the buyer-facing ones (first-time user, multiple ventures, layoffs, 60 hours, master the art) and the recruitment ones (deep work, career growth, freelance EAs).
 10. **Do not change URLs** of pages that rank, even where a word like "outsource" is off-brand.
 
 ## How to read this doc
@@ -52,7 +52,7 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 | **Time back** | More than 60 hours a month back (about 15 hours a week). Fine in articles; never on /pricing/, never per tier, never as assistant hours. | Any DonnaPro "hours" package or hour cap, e.g. "60 hrs (dedicated)" in comparison tables. | 1 file: best-virtual-assistant-companies-uk |
 | **Availability** | Available throughout DonnaPro business hours, 08:00 to 16:00 CET. | "your business hours", "in your time zone". | 9 files: top-5-virtual-assistant-services-europe, SEO titles (rank-math.json), switzerland-page, how-to-choose-executive-assistant-agency, faq-page, denmark page and 3 more |
 | **Clients per assistant** | Never stated. A full-time assistant has no other client. | "2-3 executives", "2-4 executives", "three clients", "multiple clients at once". | 22 files: SEO titles (rank-math.json), executive-assistant-agency-vs-offshore-virtual-assistant, remote-work-culture-donnapro, remote-executive-assistant-complete-guide, full-time-executive-assistant page, deep-work-remote-company and 16 more |
-| **Location** | DonnaPro assistants are from the EU: say "EU assistants" or "from the EU". Never a headcount. | "based in the EU" (not all of them live in the EU). Any number of assistants. "EU-based" is a separate call: it is in 100 files, including 74 SEO titles and descriptions. | 22 files: SEO titles (rank-math.json), security, PricingSection, virtual-executive-assistant, uk, switzerland-page and 16 more |
+| **Location** | DonnaPro assistants are from the EU: say "EU assistants" or "from the EU". Never a headcount. | "based in the EU" (not all of them live in the EU). Any number of assistants. "EU-based" stays (Zoran, 9 Dec). | 22 files: SEO titles (rank-math.json), security, PricingSection, virtual-executive-assistant, uk, switzerland-page and 16 more |
 | **Process facts** | 2,500+ pages of SOPs; 50+ data points for matching; IT setup on day seven to nine of onboarding. | - | - |
 | **Clients** | About 40% of clients have never worked with an EA before. About a quarter have their assistant sign the client's own NDA. | - | - |
 | **Industries** | Keep "110+ industries". It comes from Spark Agency, but Filip worked with those clients, so the statement is true (Zoran, 9 Dec). | - | - |
@@ -842,14 +842,14 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 
 **Olivia:** No 2027 change needed: no year; the one dated fact, "89% as of January 2026", is internal DonnaPro data and keeps its real date. Flags: Olivia/Filip, that figure will be a year old in January 2027, so supply a current figure or remove it. Zoran: the page has a "noindex" tag.
 
-**Suggested:** Replace "89% as of January 2026" with "91% of clients stay after the 60-day trial" unless Filip has a current figure for this measure. Remove "about a third of our portfolio" unless the CRM backs it. Then index the page: it is written for buyers.
+**Suggested:** Replace "89% as of January 2026" with "91% of clients stay after the 60-day trial" unless Filip has a current figure for this measure. Remove "about a third of our portfolio" unless the CRM backs it. The page stays noindex (Zoran, 9 Dec).
 
 ### Europe Is Laying Off Thousands. Someone Still Has to Do the Work.
 [https://donnapro.com/ceo-insights/layoff-wave-is-here/](https://donnapro.com/ceo-insights/layoff-wave-is-here/) · Year matters - verified
 
 | Section | Current | Olivia | Suggested | Why |
 |---|---|---|---|---|
-| Title, meta title, H1 | "Europe Is Laying Off Thousands. Someone Still Has to Do the Work." | No change. No year in the title.⏎Olivia's note: Zoran: the page has a "noindex" tag. | Same as Olivia. Remove the noindex once the opening is fixed: this page answers a buyer question. | Buyer-facing pages should be indexed (rule 9). |
+| Title, meta title, H1 | "Europe Is Laying Off Thousands. Someone Still Has to Do the Work." | No change. No year in the title.⏎Olivia's note: Zoran: the page has a "noindex" tag. | Same as Olivia. The page stays noindex (Zoran, 9 Dec). | Every noindex page stays noindex (Zoran, 9 Dec). |
 | Opening, second paragraph | "Germany's automotive sector lost 47,000 jobs last year alone." | Germany's car industry has lost around 125,800 jobs since 2019, including 32,000 in the year to early 2026, according to EY.⏎Olivia's note: Olivia: the original 47,000 could not be traced. | Same as Olivia. | Agree. |
 | Opening, second paragraph | "UK unemployment hit a five-year peak." | UK unemployment reached 5.0 percent a year ago and stood at 4.6 percent in the three months to September 2026.⏎Olivia's note: Olivia: the new figure weakens the "layoff wave" point. You may prefer to drop the UK sentence. | Delete the UK sentence. | At 4.6% it no longer supports a "layoff wave" point; a weak stat is worse than none. |
 | Opening, first paragraph | "Bosch is cutting 13,000 jobs. Volkswagen eliminated 7,000 roles in Germany. Rolls-Royce is shedding 2,500 positions... ASML... cut 1,700 jobs" | No change⏎Olivia's note: Olivia: Rolls-Royce's 2,500 cuts date from an earlier announcement; reword in the past tense or confirm. | Past tense, with the year of each announcement taken from the original source: "Bosch announced 13,000 cuts in [year]", "Rolls-Royce announced 2,500 in [year]". | Dated facts stay true when an AI answer quotes them out of context. |
@@ -861,7 +861,7 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 
 **Olivia:** No 2027 change needed: evergreen advice with no year and no dated figures (checked 3 Dec 2026). Zoran: the page has a "noindex" tag.
 
-**Suggested:** Index the page: it is written for first-time EA buyers, about 40% of our clients.
+**Suggested:** No 2027 change. The page stays noindex (Zoran, 9 Dec).
 
 ### The Remote Company That Pays for Deep Work (and Rejects Hustle Culture)
 [https://donnapro.com/ceo-insights/deep-work-remote-company/](https://donnapro.com/ceo-insights/deep-work-remote-company/) · No 2027 change needed
@@ -882,7 +882,7 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 
 **Olivia:** No 2027 change needed: evergreen, no year; the Forbes link carries its real year (2023) in its address only. Flags: Olivia/Filip, the two "world's first" claims are worded differently and have no source. Zoran: empty "FAQ" heading, "noindex, follow" tag. The Anna section is a guest voice and was left alone.
 
-**Suggested:** Remove both "world's first" claims unless sourced. Delete the empty FAQ heading. Index the page (buyer-facing).
+**Suggested:** Remove both "world's first" claims unless sourced. Delete the empty FAQ heading. The page stays noindex (Zoran, 9 Dec).
 
 ### They Loved Freelancing, Until They Found Something Better
 [https://donnapro.com/ceo-insights/why-freelance-assistants-quit/](https://donnapro.com/ceo-insights/why-freelance-assistants-quit/) · No 2027 change needed
@@ -896,7 +896,7 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 
 **Olivia:** No 2027 change needed: personal evergreen story; "from 2016 onward" is a real date in the founder's history and stays, and "more than seven years" is still true. Zoran: "noindex" tag; the H1 has a stray comma ("My Assistant, And I Use").
 
-**Suggested:** "more than seven years" becomes "since 2016", so it never goes out of date. Fix the H1 comma. Index the page.
+**Suggested:** "more than seven years" becomes "since 2016", so it never goes out of date. Fix the H1 comma. The page stays noindex (Zoran, 9 Dec).
 
 ## Olivia's five decisions: my answers
 | # | Decision | My answer | Why |
@@ -912,7 +912,7 @@ Every row below applies to the whole site, not only the pages in this doc. The l
 2. **Once Zoran approves the fact set:** apply it site-wide in one pass, including pages outside these docs (country pages, FAQ page, VEA page). The "Still live" column lists them.
 3. **Titles to 2027** on the pages marked "Year matters", with the real Updated date. Titles live in the Rank Math data (src/data/seo/rank-math.json) as well as the article files, and the Related Guides cards repeat old titles.
 4. **Claims last:** after each author approves their first-person lines. Start with the money pages (cost guides and comparisons).
-5. **Noindex:** index the buyer pages after their fixes; keep the recruitment pages noindex.
+5. **Noindex:** every page that is noindex today stays noindex (Zoran, 9 Dec).
 
 ## Still open, for Filip
 - The 20 to 30 year AI forecast in his name.

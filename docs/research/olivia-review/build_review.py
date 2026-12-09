@@ -76,7 +76,7 @@ The two connect in one place: **consistency**. ChatGPT and Google build their pi
 6. **Real prices stay.** No placeholders: buyers and AI answers look for the price. One price set, matching /pricing/.
 7. **No hours and no clients per assistant on DonnaPro.** Time clients get back (60+ hours a month) is fine; an hour package or "2-3 executives" is not.
 8. **Market figures are sourced and dated**, and the sum is shown. One UK cost basis, one exchange rate, one recruiter fee range.
-9. **Noindex pages.** Index the buyer-facing ones (first-time user, multiple ventures, layoffs, 60 hours); master the art stays noindex; keep the recruitment ones noindex (deep work, career growth, freelance EAs).
+9. **Noindex pages stay noindex** (Zoran, 9 Dec): the buyer-facing ones (first-time user, multiple ventures, layoffs, 60 hours, master the art) and the recruitment ones (deep work, career growth, freelance EAs).
 10. **Do not change URLs** of pages that rank, even where a word like "outsource" is off-brand.
 
 ## How to read this doc
@@ -246,7 +246,7 @@ ORDER = '''## Order of work
 2. **Once Zoran approves the fact set:** apply it site-wide in one pass, including pages outside these docs (country pages, FAQ page, VEA page). The "Still live" column lists them.
 3. **Titles to 2027** on the pages marked "Year matters", with the real Updated date. Titles live in the Rank Math data (src/data/seo/rank-math.json) as well as the article files, and the Related Guides cards repeat old titles.
 4. **Claims last:** after each author approves their first-person lines. Start with the money pages (cost guides and comparisons).
-5. **Noindex:** index the buyer pages after their fixes; keep the recruitment pages noindex.
+5. **Noindex:** every page that is noindex today stays noindex (Zoran, 9 Dec).
 
 ## Still open, for Filip
 - The 20 to 30 year AI forecast in his name.

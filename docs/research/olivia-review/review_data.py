@@ -35,7 +35,7 @@ FACTS_DONNAPRO = [
     ('Clients per assistant', 'Never stated. A full-time assistant has no other client.',
      '"2-3 executives", "2-4 executives", "three clients", "multiple clients at once".',
      r'2-3 executives|2-4 executives|two to three executives|three clients|multiple clients'),
-    ('Location', 'DonnaPro assistants are from the EU: say "EU assistants" or "from the EU". Never a headcount.', '"based in the EU" (not all of them live in the EU). Any number of assistants. "EU-based" is a separate call: it is in 100 files, including 74 SEO titles and descriptions.', r'based in the EU'),
+    ('Location', 'DonnaPro assistants are from the EU: say "EU assistants" or "from the EU". Never a headcount.', '"based in the EU" (not all of them live in the EU). Any number of assistants. "EU-based" stays (Zoran, 9 Dec).', r'based in the EU'),
     ('Process facts', '2,500+ pages of SOPs; 50+ data points for matching; IT setup on day seven to nine of onboarding.', '-', None),
     ('Clients', 'About 40% of clients have never worked with an EA before. About a quarter have their assistant sign the client\'s own NDA.', '-', None),
     ('Industries', 'Keep "110+ industries". It comes from Spark Agency, but Filip worked with those clients, so the statement is true (Zoran, 9 Dec).', '-',
@@ -283,7 +283,7 @@ CLAIMS = {
  ],
  'first-time-executive-assistant-user': [
   (0, 'Many founders have these doubts, even if they do not say so. On a sales call, one founder told me that needing an assistant made him feel he was not good enough. Many feel the same; almost none say it.', 'Same as Olivia.'),
-  (1, 'You are not alone: about 40% of DonnaPro clients have never worked with an EA before.', 'Same as Olivia. The page is noindex today; index it (it is written for buyers), otherwise the claims reach nobody.'),
+  (1, 'You are not alone: about 40% of DonnaPro clients have never worked with an EA before.', 'Same as Olivia. The page stays noindex (Zoran, 9 Dec).'),
  ],
  'deep-work-remote-company': [
   (0, 'Instead, clients get fixed hours: DonnaPro assistants are available from 08:00 to 16:00 CET.', 'Same as Olivia. Noindex recruitment page: fine to add, but it will not reach buyers. Remove "multiple clients at once" on this page.'),
@@ -502,13 +502,13 @@ REFRESH_NOTES = {
  'is-a-virtual-executive-assistant-worth-it': '"around £2,500 a month" becomes "from £2,350 a month". "more than £200K+" becomes "more than £200,000". Replace "200 to 400 percent" with the sum: 60 hours at £200 is £12,000 a month against £2,350 (as on the UK cost guide). "£75,000+" becomes "about £70,000 with NI and pension, and closer to £75,000 with equipment". Delete the "30% of first-year salary" bad-hire figure.',
  'is-your-assistant-a-strategic-partner': 'Add 2013 to the McKinsey survey. Delete or source "€40,000 to €75,000". Keep €2,700.',
  'virtual-assistant-in-nordics-guide': 'Delete the "30% of first-year salary" claim. Fix the empty FAQ heading and the double author bio.',
- 'executive-assistant-multiple-ventures': 'Replace "89% as of January 2026" with "91% of clients stay after the 60-day trial" unless Filip has a current figure for this measure. Remove "about a third of our portfolio" unless the CRM backs it. Then index the page: it is written for buyers.',
- 'first-time-executive-assistant-user': 'Index the page: it is written for first-time EA buyers, about 40% of our clients.',
+ 'executive-assistant-multiple-ventures': 'Replace "89% as of January 2026" with "91% of clients stay after the 60-day trial" unless Filip has a current figure for this measure. Remove "about a third of our portfolio" unless the CRM backs it. The page stays noindex (Zoran, 9 Dec).',
+ 'first-time-executive-assistant-user': 'No 2027 change. The page stays noindex (Zoran, 9 Dec).',
  'deep-work-remote-company': 'Check "Rated 4.8 out of 5 on Google" against the live profile. Remove "multiple clients at once". Keep noindex: it is a recruitment and culture page.',
  'executive-assistant-career-growth': 'Fix the leftover AI alt text today. 20 days of training becomes two weeks. Keep noindex (recruitment page).',
- 'master-the-art-of-working-with-an-assistant': 'Remove both "world\'s first" claims unless sourced. Delete the empty FAQ heading. Index the page (buyer-facing).',
+ 'master-the-art-of-working-with-an-assistant': 'Remove both "world\'s first" claims unless sourced. Delete the empty FAQ heading. The page stays noindex (Zoran, 9 Dec).',
  'why-freelance-assistants-quit': '20 days of training becomes two weeks. Use current role titles (Account Manager, Quality Manager). Keep noindex (recruitment page).',
- 'how-i-work-with-my-assistant-to-save-60-hours-per-month': '"more than seven years" becomes "since 2016", so it never goes out of date. Fix the H1 comma. Index the page.',
+ 'how-i-work-with-my-assistant-to-save-60-hours-per-month': '"more than seven years" becomes "since 2016", so it never goes out of date. Fix the H1 comma. The page stays noindex (Zoran, 9 Dec).',
  'ceo-time-management-strategy': 'Same as Olivia: fix the Deep Work link.',
 }
 
@@ -541,7 +541,7 @@ _MORE = {
   ('stable function', 'That is a shrinking but still large function, not a disappearing one.', 'With BLS now projecting a 2% fall, "stable" contradicts the sentence before it.'),
  ],
  'layoff-wave-is-here': [
-  ('Title, meta title', 'Same as Olivia. Remove the noindex once the opening is fixed: this page answers a buyer question.', 'Buyer-facing pages should be indexed (rule 9).'),
+  ('Title, meta title', 'Same as Olivia. The page stays noindex (Zoran, 9 Dec).', 'Every noindex page stays noindex (Zoran, 9 Dec).'),
   ('Rolls-Royce', 'Past tense, with the year of each announcement taken from the original source: "Bosch announced 13,000 cuts in [year]", "Rolls-Royce announced 2,500 in [year]".', 'Dated facts stay true when an AI answer quotes them out of context.'),
  ],
 }
