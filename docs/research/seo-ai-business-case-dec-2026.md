@@ -1,79 +1,54 @@
 ---
-title: SEO and AI in 2027: keep the work, cut the spend
+title: SEO and AI in 2027: keep building, at half the cost
 eyebrow: Proposal
-meta: For Filip · 10 Dec 2026 · January to June 2027 · Anything about the future is a hypothesis
-footer: DonnaPro · SEO and AI business case · Internal
+meta: For Filip · 10 Dec 2026 · January to June 2027 · A hypothesis, checked in June
+footer: DonnaPro · SEO and AI proposal · Internal
 ---
 
-**Short answer: keep the work, cut the spend.** From January we go from about €5k to about €2k a month: we stop the Aylish and Laurens retainers and keep only our own outreach. Zoran and Olivia stay on it, and we judge it in June 2027 against the numbers at the end.
+**Short answer:** keep building our Google and AI visibility, but at about half the cost: around €2,000 a month instead of about €4,600 (€12k for six months instead of about €28k). Pause the Aylish and Laurens retainers for now, keep our own outreach, and put more of our own time into our website. We check the result in June 2027.
 
-## Where we honestly stand
+## What organic brings us today
 
-- **The money did not move calls.** We spent €22.9k from July to November (€5.7k in H1). Google and AI calls: 5.5 a month in H1, then 1, 1, 6, 3 and 4 from July to November.
-- **Google grew until August and is now sliding.** Search visitors in client markets: 495 in August, 384 in November (still a third above last year). Google's 19 November update pushed our UK money searches from about 9th to the mid-20s ("virtual assistant uk" 9 to 24). Bing impressions halved from August to November.
-- **AI clicks collapsed in October.** ChatGPT now answers more from memory and hides where its clicks come from: AI visitors in client markets fell from 55 to 59 a month to 18 to 20. From memory, ChatGPT does not know us ("Donna Pro" is a music app).
-- **It is still our best channel.** Google and AI calls close at 36% (21 of 59 in Filip's log), Meta at 15%. Over half of today's MRR (€48k to €55k of €85.9k) is from clients who first found us through Google or AI.
-- **Since September the gap is wider.** Filip's and Sanda's calls, 1 Sep to 8 Dec: organic 15 calls, 6 clients (40%); Meta 32 calls, 1 client (3%), with 12 Meta follow-ups still open that Sanda rates at 0 to 10% each. Meta fills the calendar, organic closes.
+Filip's and Sanda's sales sheets, 1 June to 8 December 2026:
 
-## Where the money goes
+- **Organic (Google and AI): 23 sales calls, 9 new clients.** About 4 in 10 calls become clients. One more, a €6,500 full-time proposal, is still open.
+- **Meta: 34 sales calls, 1 new client so far.** 12 Meta leads are still in follow-up.
 
-| July to November 2026 | Total | A month |
-|---|---|---|
-| Aylish (PR retainer) | €8,750 | €1,750 |
-| Laurens (press placements) | €7,745 | about €1,550 |
-| Our own outreach | €6,474 | €1,300 (€1,900 since Sep) |
-| Total | €22,969 | about €4,600 |
+Organic brings fewer leads, but they buy. Meta fills the calendar; organic fills the client list.
 
-The two agencies are 72% of the spend. Our own outreach already runs at about €2k a month.
+## Why we keep investing (our hypothesis)
 
-## What the agencies bought still counts
+- **Buyers search before they book.** Before someone books a call, they Google "virtual assistant UK" or ask ChatGPT whom to hire. Both give them a short list. If we are not on it, a competitor is.
+- **AI repeats what the web says.** ChatGPT, Google's AI answers and Claude don't pick on their own. They quote pages that rank on Google and Bing, and "best of" lists on other websites: hundreds of different sites, and about 40% of what they quote are independent lists. Good SEO is good AI.
+- **If we stop, competitors take our place.** Google's update on 19 November pushed our main UK searches from about 9th to the mid-20s. Positions slip fast, competitors keep publishing and collecting mentions, and winning a place back costs more than keeping it.
+- **2027 is when AI learns who we are.** ChatGPT does not know DonnaPro from memory yet. What is written about us next year shapes what the next AI models learn.
 
-Aylish and Laurens got us onto Business Insider, Entrepreneur, The Next Web, VentureBeat, Psychology Today, City AM and IBTimes UK. Those pages stay live after we stop paying, they lift our Google and Bing rankings, and **good SEO is good AI**: ChatGPT searches Bing before answering (we see its searches in our Bing data), and Google's AI Overviews quote pages that rank. We cannot show a call that came through them.
+## Why half, not all
 
-## How AI assistants decide whom to name
+- **More money did not bring more calls.** From July to November we spent about €23k, and organic calls did not go up: 5.5 a month in the first half of the year, about 4 a month since September.
+- **The two agencies were over 70% of that spend.** The articles they placed (Business Insider, Entrepreneur, VentureBeat and others) stay online and keep helping us, so pausing them keeps that value and saves the most money.
+- **Our own outreach already costs about €2,000 a month** and gets us onto the "best of" lists AI reads. We only pay for a placement if the site ranks on Google or Bing, or AI already quotes it.
 
-- **They quote a huge number of other people's websites.** A July 2026 study (Prefer) found **713 different websites** cited by ChatGPT, Claude, Gemini and Perplexity for buyer questions, and only 5 used by all four. 40% of citations were independent "best of" lists; vendors' own sites got 34% (ChatGPT: 23%).
-- **Per topic, a short list decides.** About 30 websites hold two thirds of ChatGPT's citations in a topic (Kevin Indig, March 2026). Ranking on Google and Bing is how a site gets onto that list.
-- **Buyers are there.** 14 of the 29 clients who answered our questionnaire say AI found us, and 51% of B2B buyers now start vendor research in an AI chatbot more often than in Google (G2, 2026).
-- **ChatGPT or Claude matters less than it seems.** The two clients who ticked Claude are tracked arriving from ChatGPT and Google. Each assistant reads its own slice of the web, so the fix is the same for all: be on more of the sites they read.
+## What we do differently
 
-## Three options for January to June 2027
+- **Quality over quantity on our own website.** Fewer new articles. Instead we update our key pages more often (pricing, comparisons, country pages) and make each one the best answer for its search. Google and AI both favour fresh, useful pages, and it saves Zoran's and Olivia's time.
+- **Win back our main UK searches.** Rebuild the comparison pages that brought two of the September clients.
+- **More reviews.** Ask every client after the trial. We have 11 on Trustpilot today.
 
-| Option | A month | 6 months | What we do |
-|---|---|---|---|
-| A. Keep as now | about €5k | €30k | Aylish, Laurens and our own outreach |
-| B. Lean (proposed) | about €2k | €12k | Our own outreach only, plus Zoran's and Olivia's time |
-| C. Stop | €0 | €0 | Leave the site and the content as they are |
+## The risks
 
-**Why B**
+- **It may not work.** Nothing guarantees more calls. This is a bet, not a certainty.
+- **It is slow.** SEO takes months, and Google usually re-scores sites only at its next big update.
+- **The rules are not ours.** Google and ChatGPT both changed in the last two months, and can again.
+- **Less reach.** Without the agencies we reach fewer of the very big outlets.
+- **The real cost is time**, Zoran's and Olivia's. That is why we focus it.
 
-1. **It keeps what brings clients.** The recent wins came from Google to our own pages, and AI quotes our comparison pages. That is outreach and content work, not agency work.
-2. **It keeps what we already bought.** The top-authority mentions stay live and keep lifting rankings.
-3. **The bar is low.** €12k is less than one average client's lifetime revenue (€15.1k): one extra client in six months pays for it, about 3 extra calls at 36%.
-4. **It saves €18k against A,** and every euro left is spent by one rule: the site ranks on Google or Bing for our buyer searches, or an AI assistant already cites it.
+## How we judge it in June 2027
 
-**Why not A.** Five months and €16.5k of agency spend without a visible change in calls. At this level of evidence we should not ask for €30k.
+We compare April to June 2027 with April to June 2026, when organic brought about 6 sales calls a month.
 
-**Why not C (hypothesis).** Our best channel runs on rankings, and November showed how fast they slip. Competitors keep adding mentions while ours freeze, so the 2027 AI models learn a small DonnaPro, and a restart costs more once competitors own the 30 or so sites that decide our category.
+- **About 6 or more organic calls a month:** it works. We keep going and add money only where a placement clearly ranked or got quoted by AI.
+- **Fewer calls, but our main UK searches are back in Google's top 10:** it is working slowly. We give it until September.
+- **Fewer calls and no ranking gains:** we stop the spend and keep only our own time on it.
 
-## The risks of B
-
-1. **Less reach.** Our own outreach reaches mid-size sites, not the biggest outlets.
-2. **Still unproven.** AI answers differ per person and no tool tracks them, so part of the verdict rests on samples.
-3. **The rules are not ours.** ChatGPT changed in October, Google in November; both can again.
-4. **The real cost is time.** Zoran's and Olivia's hours are not in the €2k.
-
-## What we expect by June 2027, and how we check
-
-| Measure | Today | June 2027 |
-|---|---|---|
-| Google + AI calls a month | 4.3 (Sep to Nov) | 5 or more (H1 2026: 5.5) |
-| UK money searches ("virtual assistant uk" and 3 more) | 24th to 31st | top 10 again |
-| Websites linking to us | 229 | 300 |
-| Trustpilot reviews | 11 | 40 |
-| AI names us (25 buyer questions, weekly sample) | sample starts January | rising |
-
-- **June 2027:** at 5 or more calls a month with the other measures rising, we consider adding one agency back, paid only for placements that rank or get cited. At 4 or fewer with flat measures, we stop the spend and keep only Zoran's and Olivia's time on the site.
-- **From January:** log Google and AI calls apart; ask leads which AI tool they use.
-
-*Sources: Prefer, Indig, G2; Spent sheet, PostHog, Search Console, Bing, CRM, Filip's log.*
+From January we log Google and AI calls separately and ask every lead how they found us.
